@@ -20,6 +20,7 @@ Welcome to the USAJobs listings page! Here you will find the most recent federal
 | [IT Specialist (INFOSEC)](https://www.usajobs.gov:443/job/895123900) | Multiple Locations | 2026-12-14 | [Apply Here](https://www.usajobs.gov:443/job/895123900) |
 | [Lead IT Cybersecurity Specialist (InfoSec)](https://www.usajobs.gov:443/job/894990600) | Multiple Locations | 2026-12-14 | [Apply Here](https://www.usajobs.gov:443/job/894990600) |
 | [IT SPECIALIST (INFOSEC) (IT TECHNICAL EXPERT)](https://www.usajobs.gov:443/job/895335400) | Multiple Locations | 2026-12-14 | [Apply Here](https://www.usajobs.gov:443/job/895335400) |
+| [IT SPECIALIST(APPSW)](https://www.usajobs.gov:443/job/895186800) | Multiple Locations | 2026-12-21 | [Apply Here](https://www.usajobs.gov:443/job/895186800) |
 | [IT SPECIALIST (APPSW)](https://www.usajobs.gov:443/job/893795700) | Multiple Locations | 2026-12-14 | [Apply Here](https://www.usajobs.gov:443/job/893795700) |
 | [Information Technology Specialist (Customer Support)](https://www.usajobs.gov:443/job/893959500) | Washington, District of Columbia | 2026-12-07 | [Apply Here](https://www.usajobs.gov:443/job/893959500) |
 | [IT Specialist (PLCYPLN)](https://www.usajobs.gov:443/job/868120100) | Multiple Locations | 2027-04-30 | [Apply Here](https://www.usajobs.gov:443/job/868120100) |
@@ -28,8 +29,8 @@ Welcome to the USAJobs listings page! Here you will find the most recent federal
 | [IT SPEC (INFOSEC)](https://www.usajobs.gov:443/job/890511100) | Camp Murray, Washington | 2027-01-03 | [Apply Here](https://www.usajobs.gov:443/job/890511100) |
 | [IT Product Manager](https://www.usajobs.gov:443/job/894275600) | Multiple Locations | 2026-12-15 | [Apply Here](https://www.usajobs.gov:443/job/894275600) |
 | [IT Specialist](https://www.usajobs.gov:443/job/894993900) | Vancouver, Washington | 2026-12-12 | [Apply Here](https://www.usajobs.gov:443/job/894993900) |
-| [IT CYBERSECURITY SPECIALIST (CUSTSPT)](https://www.usajobs.gov:443/job/894500700) | Indianapolis, Indiana | 2026-12-16 | [Apply Here](https://www.usajobs.gov:443/job/894500700) |
 | [IT SPECIALIST (OS/CUSTSPT)](https://www.usajobs.gov:443/job/895181300) | Yorktown, Virginia | 2026-12-10 | [Apply Here](https://www.usajobs.gov:443/job/895181300) |
+| [IT CYBERSECURITY SPECIALIST (CUSTSPT)](https://www.usajobs.gov:443/job/894500700) | Indianapolis, Indiana | 2026-12-16 | [Apply Here](https://www.usajobs.gov:443/job/894500700) |
 | [IT Specialist](https://www.usajobs.gov:443/job/885840700) | Multiple Locations | 2026-12-29 | [Apply Here](https://www.usajobs.gov:443/job/885840700) |
 | [IT Specialist](https://www.usajobs.gov:443/job/885841200) | Multiple Locations | 2026-12-29 | [Apply Here](https://www.usajobs.gov:443/job/885841200) |
 | [IT Specialist](https://www.usajobs.gov:443/job/885841600) | Multiple Locations | 2026-12-29 | [Apply Here](https://www.usajobs.gov:443/job/885841600) |
@@ -40,7 +41,6 @@ Welcome to the USAJobs listings page! Here you will find the most recent federal
 | [IT Specialist (SYSADMIN/OS)](https://www.usajobs.gov:443/job/894622300) | Portland, Oregon | 2026-12-10 | [Apply Here](https://www.usajobs.gov:443/job/894622300) |
 | [IT SPEC (INFOSEC)](https://www.usajobs.gov:443/job/891795100) | Lincoln, Nebraska | 2027-10-03 | [Apply Here](https://www.usajobs.gov:443/job/891795100) |
 | [IT Program Manager](https://www.usajobs.gov:443/job/895043300) | Multiple Locations | 2026-12-09 | [Apply Here](https://www.usajobs.gov:443/job/895043300) |
-| [IT SPEC (PLCYPLN)](https://www.usajobs.gov:443/job/893366600) | Rome, New York | 2026-12-18 | [Apply Here](https://www.usajobs.gov:443/job/893366600) |
 | [IT Specialist (Sysanalys)](https://www.usajobs.gov:443/job/894846300) | Location Negotiable After Selection | 2026-12-07 | [Apply Here](https://www.usajobs.gov:443/job/894846300) |
 | [IT Specialist (Artificial Intelligence)](https://www.usajobs.gov:443/job/894577000) | Location Negotiable After Selection | 2026-12-07 | [Apply Here](https://www.usajobs.gov:443/job/894577000) |
 | [It Specialist (Sysanalys)](https://www.usajobs.gov:443/job/894566200) | Location Negotiable After Selection | 2026-12-07 | [Apply Here](https://www.usajobs.gov:443/job/894566200) |
@@ -48,17 +48,18 @@ Welcome to the USAJobs listings page! Here you will find the most recent federal
 | [IT Specialist](https://www.usajobs.gov:443/job/894497800) | Location Negotiable After Selection | 2026-12-10 | [Apply Here](https://www.usajobs.gov:443/job/894497800) |
 | [Supervisory IT Specialist (INFOSEC)](https://www.usajobs.gov:443/job/894669500) | Location Negotiable After Selection | 2026-12-07 | [Apply Here](https://www.usajobs.gov:443/job/894669500) |
 | [IT Cybersecurity Specialist (Security)](https://www.usajobs.gov:443/job/894825000) | Multiple Locations | 2026-12-11 | [Apply Here](https://www.usajobs.gov:443/job/894825000) |
+| [IT PROJECT MANAGER (APPSW)](https://www.usajobs.gov:443/job/895146100) | Multiple Locations | 2026-12-21 | [Apply Here](https://www.usajobs.gov:443/job/895146100) |
 | [IT PROJECT MANAGER (PLCYPLN)](https://www.usajobs.gov:443/job/893522200) | Indianapolis, Indiana | 2026-12-07 | [Apply Here](https://www.usajobs.gov:443/job/893522200) |
 | [IT SPECIALIST (APPSW)](https://www.usajobs.gov:443/job/894691500) | Multiple Locations | 2026-12-15 | [Apply Here](https://www.usajobs.gov:443/job/894691500) |
+| [IT CYBERSECURITY SPECIALIST (INFOSEC)](https://www.usajobs.gov:443/job/895355300) | Multiple Locations | 2026-12-21 | [Apply Here](https://www.usajobs.gov:443/job/895355300) |
 | [IT PROJECT MANAGER (PROJMGT)](https://www.usajobs.gov:443/job/893156400) | Indianapolis, Indiana | 2026-12-07 | [Apply Here](https://www.usajobs.gov:443/job/893156400) |
+| [IT SPECIALIST (APPSW)](https://www.usajobs.gov:443/job/895353700) | Multiple Locations | 2026-12-22 | [Apply Here](https://www.usajobs.gov:443/job/895353700) |
 | [IT CYBERSECURITY SPECIALIST (APPSW/INFOSEC)](https://www.usajobs.gov:443/job/895138700) | Multiple Locations | 2026-12-21 | [Apply Here](https://www.usajobs.gov:443/job/895138700) |
 | [IT PROJECT MANAGER (ENTARCH)](https://www.usajobs.gov:443/job/894057400) | Indianapolis, Indiana | 2026-12-08 | [Apply Here](https://www.usajobs.gov:443/job/894057400) |
 | [Information Technology Specialist  (Network Services)](https://www.usajobs.gov:443/job/893443800) | Herndon, Virginia | 2026-12-10 | [Apply Here](https://www.usajobs.gov:443/job/893443800) |
 | [Supervisory Information Technology Specialist (PLCYPLN INFOSEC)](https://www.usajobs.gov:443/job/895110700) | Ashburn, Virginia | 2026-12-10 | [Apply Here](https://www.usajobs.gov:443/job/895110700) |
+| [IT SPEC (PLCYPLN)](https://www.usajobs.gov:443/job/893366600) | Rome, New York | 2026-12-18 | [Apply Here](https://www.usajobs.gov:443/job/893366600) |
 | [IT CYBERSECURITY SPECIALIST (APPSW/INFOSEC)](https://www.usajobs.gov:443/job/894368900) | Multiple Locations | 2026-12-15 | [Apply Here](https://www.usajobs.gov:443/job/894368900) |
-| [IT SPECIALIST (SYSANALYSIS)](https://www.usajobs.gov:443/job/894206400) | Randolph AFB, Texas | 2026-12-07 | [Apply Here](https://www.usajobs.gov:443/job/894206400) |
-| [IT SPECIALIST (NETWORK)](https://www.usajobs.gov:443/job/894567600) | Fort Meade, Maryland | 2026-12-08 | [Apply Here](https://www.usajobs.gov:443/job/894567600) |
-| [ServiceNow Subject Matter Expert](https://www.usajobs.gov:443/job/894109900) | Washington, District of Columbia | 2026-12-09 | [Apply Here](https://www.usajobs.gov:443/job/894109900) |
 | [IT Specialist (Data Management)](https://www.usajobs.gov:443/job/893815100) | Oklahoma City, Oklahoma | 2026-12-07 | [Apply Here](https://www.usajobs.gov:443/job/893815100) |
 | [IT CYBERSECURITY SPECIALIST (DATAMGT/INFOSEC)](https://www.usajobs.gov:443/job/893761600) | Multiple Locations | 2026-12-08 | [Apply Here](https://www.usajobs.gov:443/job/893761600) |
 | [CARTOGRAPHIC TECHNICIAN](https://www.usajobs.gov:443/job/894970300) | Nellis AFB, Nevada | 2026-12-09 | [Apply Here](https://www.usajobs.gov:443/job/894970300) |
@@ -86,10 +87,10 @@ Welcome to the USAJobs listings page! Here you will find the most recent federal
 | [SUPPLY SYSTEMS ANALYST](https://www.usajobs.gov:443/job/894563200) | Multiple Locations | 2026-12-08 | [Apply Here](https://www.usajobs.gov:443/job/894563200) |
 | [SUPPLY SYSTEMS ANALYST](https://www.usajobs.gov:443/job/892049600) | Hastings, Nebraska | 2027-10-03 | [Apply Here](https://www.usajobs.gov:443/job/892049600) |
 | [SUPPLY SYSTEMS ANALYST](https://www.usajobs.gov:443/job/894497000) | Lincoln, Nebraska | 2027-10-03 | [Apply Here](https://www.usajobs.gov:443/job/894497000) |
+| [SUPPLY SYSTEMS ANALYST](https://www.usajobs.gov:443/job/895337300) | Naval Support Activity, Mechanicsburg Detach., Philadelphia, Pennsylvania | 2026-12-09 | [Apply Here](https://www.usajobs.gov:443/job/895337300) |
 | [SUPPLY SYSTEMS ANALYST](https://www.usajobs.gov:443/job/894794000) | San Diego, California | 2026-12-08 | [Apply Here](https://www.usajobs.gov:443/job/894794000) |
 | [SUPPLY SYSTEMS ANALYST (TITLE 32)](https://www.usajobs.gov:443/job/893887400) | Jacksonville, Florida | 2026-12-09 | [Apply Here](https://www.usajobs.gov:443/job/893887400) |
 | [Systems Risk Analyst](https://www.usajobs.gov:443/job/892346800) | Washington, District of Columbia | 2026-12-21 | [Apply Here](https://www.usajobs.gov:443/job/892346800) |
-| [Supply Systems Analyst](https://www.usajobs.gov:443/job/894481000) | Jacksonville, Florida | 2026-12-06 | [Apply Here](https://www.usajobs.gov:443/job/894481000) |
 | [SUPPLY SYSTEMS ANALYST (INDEF) (TITLE 32)](https://www.usajobs.gov:443/job/890620300) | Draper, Utah | 2026-12-15 | [Apply Here](https://www.usajobs.gov:443/job/890620300) |
 | [SUPPLY SYSTEMS ANALYST](https://www.usajobs.gov:443/job/894783000) | Multiple Locations | 2026-12-08 | [Apply Here](https://www.usajobs.gov:443/job/894783000) |
 | [TITLE 32 SUPPLY SYSTEMS ANALYST (MI USPFO)](https://www.usajobs.gov:443/job/893712800) | Lansing, Michigan | 2026-12-10 | [Apply Here](https://www.usajobs.gov:443/job/893712800) |
@@ -98,8 +99,8 @@ Welcome to the USAJobs listings page! Here you will find the most recent federal
 | [FINANCIAL SYSTEMS ANALYST](https://www.usajobs.gov:443/job/894228100) | Multiple Locations | 2026-12-15 | [Apply Here](https://www.usajobs.gov:443/job/894228100) |
 | [FINANCIAL SYSTEMS ANALYST](https://www.usajobs.gov:443/job/894614300) | Indianapolis, Indiana | 2026-12-17 | [Apply Here](https://www.usajobs.gov:443/job/894614300) |
 | [IT Systems Analyst (Interface Agreements and Integration)](https://www.usajobs.gov:443/job/894502900) | Multiple Locations | 2026-12-16 | [Apply Here](https://www.usajobs.gov:443/job/894502900) |
+| [IT SPECIALIST (SYSANALYSIS)](https://www.usajobs.gov:443/job/894206400) | Randolph AFB, Texas | 2026-12-07 | [Apply Here](https://www.usajobs.gov:443/job/894206400) |
 | [Cyber Investigative Analyst](https://www.usajobs.gov:443/job/894192400) | Beltsville, Maryland | 2026-12-09 | [Apply Here](https://www.usajobs.gov:443/job/894192400) |
-| [Program Analyst](https://www.usajobs.gov:443/job/894478500) | Springfield, Virginia | 2026-12-06 | [Apply Here](https://www.usajobs.gov:443/job/894478500) |
 | [FINANCIAL ANALYST](https://www.usajobs.gov:443/job/894435000) | Fort Lee, Virginia | 2026-12-07 | [Apply Here](https://www.usajobs.gov:443/job/894435000) |
 | [PROGRAM ANALYST](https://www.usajobs.gov:443/job/894494800) | Stafford, Virginia | 2026-12-07 | [Apply Here](https://www.usajobs.gov:443/job/894494800) |
 | [Financial Analyst](https://www.usajobs.gov:443/job/895191400) | Fort Belvoir, Virginia | 2026-12-11 | [Apply Here](https://www.usajobs.gov:443/job/895191400) |
@@ -107,12 +108,14 @@ Welcome to the USAJobs listings page! Here you will find the most recent federal
 | [PROCUREMENT ANALYST](https://www.usajobs.gov:443/job/895209600) | Joint Base Anacostia-Bolling, District of Columbia | 2026-12-08 | [Apply Here](https://www.usajobs.gov:443/job/895209600) |
 | [FINANCIAL MANAGEMENT ANALYST](https://www.usajobs.gov:443/job/894387400) | Patuxent River, Maryland | 2026-12-08 | [Apply Here](https://www.usajobs.gov:443/job/894387400) |
 | [Management and Program Analyst for HSA 2.4](https://www.usajobs.gov:443/job/895367200) | Location Negotiable After Selection | 2026-12-08 | [Apply Here](https://www.usajobs.gov:443/job/895367200) |
+| [Program Analyst (Informatics)](https://www.usajobs.gov:443/job/895270400) | Multiple Locations | 2026-12-11 | [Apply Here](https://www.usajobs.gov:443/job/895270400) |
 | [Senior Network Administrator](https://www.usajobs.gov:443/job/894363600) | Multiple Locations | 2026-12-11 | [Apply Here](https://www.usajobs.gov:443/job/894363600) |
 | [IT SPECIALIST (NETWORK)](https://www.usajobs.gov:443/job/894830600) | Suffolk, Virginia | 2026-12-07 | [Apply Here](https://www.usajobs.gov:443/job/894830600) |
 | [Interdisciplinary (Inventory and Monitoring Network Program Manager)](https://www.usajobs.gov:443/job/894009200) | Ashland, Oregon | 2026-12-07 | [Apply Here](https://www.usajobs.gov:443/job/894009200) |
 | [Information Technology Specialist (Network)](https://www.usajobs.gov:443/job/895349200) | Schofield Barracks, Hawaii | 2026-12-08 | [Apply Here](https://www.usajobs.gov:443/job/895349200) |
 | [IT SPEC (INFOSEC/NETWORK) - TITLE 32](https://www.usajobs.gov:443/job/862387500) | Hunter AFB, Georgia | 2026-12-31 | [Apply Here](https://www.usajobs.gov:443/job/862387500) |
 | [IT SPECIALIST (NETWORK/CUSTSPT)](https://www.usajobs.gov:443/job/893923800) | Keesler AFB, Mississippi | 2026-12-07 | [Apply Here](https://www.usajobs.gov:443/job/893923800) |
+| [IT SPECIALIST (NETWORK)](https://www.usajobs.gov:443/job/894567600) | Fort Meade, Maryland | 2026-12-08 | [Apply Here](https://www.usajobs.gov:443/job/894567600) |
 | [IT Specialist (Network)](https://www.usajobs.gov:443/job/894714500) | Fort Huachuca, Arizona | 2026-12-22 | [Apply Here](https://www.usajobs.gov:443/job/894714500) |
 | [IT SPECIALIST (NETWORK/CUSTSPT)](https://www.usajobs.gov:443/job/894175700) | Elmendorf AFB, Alaska | 2026-12-07 | [Apply Here](https://www.usajobs.gov:443/job/894175700) |
 | [IT SPECIALIST (NETWORK) (TITLE 32)](https://www.usajobs.gov:443/job/893610300) | Jacksonville, Florida | 2026-12-21 | [Apply Here](https://www.usajobs.gov:443/job/893610300) |
@@ -133,9 +136,11 @@ Welcome to the USAJobs listings page! Here you will find the most recent federal
 | [IT CYBERSECURITY SPECIALIST (APPSW/INFOSEC)](https://www.usajobs.gov:443/job/894155300) | Multiple Locations | 2026-12-15 | [Apply Here](https://www.usajobs.gov:443/job/894155300) |
 | [IT SPECIALIST (CUSTOMER SUPPORT)](https://www.usajobs.gov:443/job/895350500) | Salina, Kansas | 2026-12-18 | [Apply Here](https://www.usajobs.gov:443/job/895350500) |
 | [IT SPECIALIST (CUSTOMER SUPPORT) (Title 32)](https://www.usajobs.gov:443/job/895229900) | Rapid City, South Dakota | 2026-12-18 | [Apply Here](https://www.usajobs.gov:443/job/895229900) |
+| [IT Specialist (Customer Support)](https://www.usajobs.gov:443/job/895175900) | Atlanta, Georgia | 2026-12-14 | [Apply Here](https://www.usajobs.gov:443/job/895175900) |
 | [IT Specialist (Enterprise Architect)](https://www.usajobs.gov:443/job/894689700) | Multiple Locations | 2026-12-08 | [Apply Here](https://www.usajobs.gov:443/job/894689700) |
 | [Information Technology (IT) Specialist](https://www.usajobs.gov:443/job/894303100) | Kirtland AFB, New Mexico | 2026-12-09 | [Apply Here](https://www.usajobs.gov:443/job/894303100) |
 | [IT SPECIALIST](https://www.usajobs.gov:443/job/888437200) | Location Negotiable After Selection | 2027-09-30 | [Apply Here](https://www.usajobs.gov:443/job/888437200) |
+| [IT Program Manager](https://www.usajobs.gov:443/job/895406800) | Glynco, Georgia | 2026-12-23 | [Apply Here](https://www.usajobs.gov:443/job/895406800) |
 | [IT SPECIALIST (PLCYPLN/ENTARCH)](https://www.usajobs.gov:443/job/894087500) | Ramstein, Germany | 2026-12-07 | [Apply Here](https://www.usajobs.gov:443/job/894087500) |
 
 ## Cybersecurity Jobs
@@ -163,10 +168,10 @@ Welcome to the USAJobs listings page! Here you will find the most recent federal
 | [IT Cybersecurity Specialist (PLCYPLN-INFOSEC)](https://www.usajobs.gov:443/job/894474700) | Kearneysville, West Virginia | 2026-12-09 | [Apply Here](https://www.usajobs.gov:443/job/894474700) |
 | [IT Cybersecurity Specialist (PLCYPLN-INFOSEC)](https://www.usajobs.gov:443/job/894486300) | Kearneysville, West Virginia | 2026-12-09 | [Apply Here](https://www.usajobs.gov:443/job/894486300) |
 | [Supervisory IT Cybersecurity Specialist (INFOSEC)](https://www.usajobs.gov:443/job/894777000) | Cheyenne, Wyoming | 2026-12-16 | [Apply Here](https://www.usajobs.gov:443/job/894777000) |
+| [Computer Scientist (Cybersecurity)](https://www.usajobs.gov:443/job/895383200) | Washington, District of Columbia | 2026-12-14 | [Apply Here](https://www.usajobs.gov:443/job/895383200) |
+| [Computer Scientist (Cybersecurity)](https://www.usajobs.gov:443/job/895383400) | Washington, District of Columbia | 2026-12-14 | [Apply Here](https://www.usajobs.gov:443/job/895383400) |
 | [IT CYBERSECURITY SPECIALIST (INFOSEC) TITLE 5](https://www.usajobs.gov:443/job/866957100) | Springfield, Illinois | 2027-04-28 | [Apply Here](https://www.usajobs.gov:443/job/866957100) |
 | [Senior ICAM Technical Lead](https://www.usajobs.gov:443/job/891316000) | Arlington, Virginia | 2027-04-25 | [Apply Here](https://www.usajobs.gov:443/job/891316000) |
-| [Cybersecurity Principal Specialist - Threat Hunt & Incident Response/Network Forensics #5302](https://www.usajobs.gov:443/job/894363900) | Washington, District of Columbia | 2026-12-10 | [Apply Here](https://www.usajobs.gov:443/job/894363900) |
-| [IT Cybersecurity Specialist](https://www.usajobs.gov:443/job/893346100) | Multiple Locations | 2027-11-18 | [Apply Here](https://www.usajobs.gov:443/job/893346100) |
 | [Personnel Security Specialist](https://www.usajobs.gov:443/job/879816800) | Springfield, Virginia | 2027-02-10 | [Apply Here](https://www.usajobs.gov:443/job/879816800) |
 | [Personnel Security Specialist](https://www.usajobs.gov:443/job/879818000) | Springfield, Virginia | 2027-02-10 | [Apply Here](https://www.usajobs.gov:443/job/879818000) |
 | [Security Specialist](https://www.usajobs.gov:443/job/894619600) | Woodlawn, Maryland | 2026-12-07 | [Apply Here](https://www.usajobs.gov:443/job/894619600) |
@@ -178,10 +183,12 @@ Welcome to the USAJobs listings page! Here you will find the most recent federal
 | [Supervisory Security Officer](https://www.usajobs.gov:443/job/894832600) | Pentagon, Arlington, Virginia | 2026-12-07 | [Apply Here](https://www.usajobs.gov:443/job/894832600) |
 | [Command Security Officer (Supervisory Security Specialist)](https://www.usajobs.gov:443/job/894591300) | Petaluma, California | 2026-12-10 | [Apply Here](https://www.usajobs.gov:443/job/894591300) |
 | [Personnel Security Specialist](https://www.usajobs.gov:443/job/895365700) | Washington Navy Yard, District of Columbia | 2026-12-17 | [Apply Here](https://www.usajobs.gov:443/job/895365700) |
+| [Physical Security Specialist](https://www.usajobs.gov:443/job/895269100) | Multiple Locations | 2026-12-11 | [Apply Here](https://www.usajobs.gov:443/job/895269100) |
 | [Physical Security Specialist](https://www.usajobs.gov:443/job/894777600) | Washington, District of Columbia | 2026-12-08 | [Apply Here](https://www.usajobs.gov:443/job/894777600) |
 | [Personnel Security Specialist](https://www.usajobs.gov:443/job/894419400) | Portland, Oregon | 2026-12-07 | [Apply Here](https://www.usajobs.gov:443/job/894419400) |
 | [Personnel Security Specialist](https://www.usajobs.gov:443/job/894701700) | Springfield, Virginia | 2026-12-08 | [Apply Here](https://www.usajobs.gov:443/job/894701700) |
 | [Personnel Security Specialist](https://www.usajobs.gov:443/job/894424500) | Farmers Branch, Texas | 2026-12-09 | [Apply Here](https://www.usajobs.gov:443/job/894424500) |
+| [Industrial Security Specialist](https://www.usajobs.gov:443/job/895160900) | Springfield, Virginia | 2026-12-11 | [Apply Here](https://www.usajobs.gov:443/job/895160900) |
 | [Security Guard](https://www.usajobs.gov:443/job/873443700) | Alexandria, Virginia | 2026-12-18 | [Apply Here](https://www.usajobs.gov:443/job/873443700) |
 | [Personnel Security Specialist](https://www.usajobs.gov:443/job/894424700) | Farmers Branch, Texas | 2026-12-09 | [Apply Here](https://www.usajobs.gov:443/job/894424700) |
 | [Electronics Security Specialist](https://www.usajobs.gov:443/job/894772800) | Multiple Locations | 2026-12-10 | [Apply Here](https://www.usajobs.gov:443/job/894772800) |
@@ -190,8 +197,6 @@ Welcome to the USAJobs listings page! Here you will find the most recent federal
 | [Security Specialist](https://www.usajobs.gov:443/job/894999600) | Baltimore, Maryland | 2026-12-14 | [Apply Here](https://www.usajobs.gov:443/job/894999600) |
 | [Physical Security Specialist](https://www.usajobs.gov:443/job/894559200) | Washington, District of Columbia | 2026-12-07 | [Apply Here](https://www.usajobs.gov:443/job/894559200) |
 | [Security Specialist](https://www.usajobs.gov:443/job/894761300) | Pearl Harbor, Hawaii | 2026-12-07 | [Apply Here](https://www.usajobs.gov:443/job/894761300) |
-| [Security Specialist](https://www.usajobs.gov:443/job/894761800) | Pearl Harbor, Hawaii | 2026-12-07 | [Apply Here](https://www.usajobs.gov:443/job/894761800) |
-| [Master Transportation Security Officer - Security Training Instructor](https://www.usajobs.gov:443/job/894993200) | Grand Forks, North Dakota | 2026-12-14 | [Apply Here](https://www.usajobs.gov:443/job/894993200) |
 | [IT SPECIALIST (INFOSEC) (IT TECHNICAL EXPERT)](https://www.usajobs.gov:443/job/895335400) | Multiple Locations | 2026-12-14 | [Apply Here](https://www.usajobs.gov:443/job/895335400) |
 | [Supervisory IT Specialist (INFOSEC)](https://www.usajobs.gov:443/job/894669500) | Location Negotiable After Selection | 2026-12-07 | [Apply Here](https://www.usajobs.gov:443/job/894669500) |
 | [IT SPEC (INFOSEC)](https://www.usajobs.gov:443/job/890511100) | Camp Murray, Washington | 2027-01-03 | [Apply Here](https://www.usajobs.gov:443/job/890511100) |
@@ -206,12 +211,12 @@ Welcome to the USAJobs listings page! Here you will find the most recent federal
 | [Supervisory IT Specialist (INFOSEC)](https://www.usajobs.gov:443/job/895062500) | Fort Huachuca, Arizona | 2026-12-14 | [Apply Here](https://www.usajobs.gov:443/job/895062500) |
 | [IT SPECIALIST (SYSADMIN/INFOSEC)](https://www.usajobs.gov:443/job/894321100) | Naval Shipyard, Portsmouth, Virginia | 2026-12-07 | [Apply Here](https://www.usajobs.gov:443/job/894321100) |
 | [IT Specialist (Information Security)](https://www.usajobs.gov:443/job/894976600) | Stuttgart, Germany | 2026-12-15 | [Apply Here](https://www.usajobs.gov:443/job/894976600) |
-| [IT Specialist (INFOSEC)](https://www.usajobs.gov:443/job/894892400) | Multiple Locations | 2026-12-06 | [Apply Here](https://www.usajobs.gov:443/job/894892400) |
 | [Deputy Chief Information Security Officer, MC-2210-3A](https://www.usajobs.gov:443/job/894203800) | Washington, District of Columbia | 2026-12-11 | [Apply Here](https://www.usajobs.gov:443/job/894203800) |
 | [IT Specialist (INFOSEC)](https://www.usajobs.gov:443/job/895355200) | Multiple Locations | 2026-12-11 | [Apply Here](https://www.usajobs.gov:443/job/895355200) |
 | [IT SPECIALIST (PLCYPLN/INFOSEC)](https://www.usajobs.gov:443/job/895203800) | Wright-Patterson AFB, Ohio | 2026-12-17 | [Apply Here](https://www.usajobs.gov:443/job/895203800) |
 | [IT SPECIALIST (INFOSEC)](https://www.usajobs.gov:443/job/893937400) | Naval Base Newport, Rhode Island | 2026-12-07 | [Apply Here](https://www.usajobs.gov:443/job/893937400) |
 | [INFORMATION TECHNOLOGY SPECIALIST (INFOSEC)](https://www.usajobs.gov:443/job/895160500) | Monterey, California | 2026-12-08 | [Apply Here](https://www.usajobs.gov:443/job/895160500) |
+| [SUPERVISORY IT SPECIALIST (INFOSEC/PLCYPLN)](https://www.usajobs.gov:443/job/894379100) | Wahiawa, Hawaii | 2026-12-11 | [Apply Here](https://www.usajobs.gov:443/job/894379100) |
 | [IT SPECIALIST (INFOSEC)](https://www.usajobs.gov:443/job/895253600) | Pearl Harbor, Hawaii | 2027-02-04 | [Apply Here](https://www.usajobs.gov:443/job/895253600) |
 | [IT Specialist (INFOSEC/SYSADMIN)](https://www.usajobs.gov:443/job/893791400) | Maxwell AFB, Alabama | 2026-12-11 | [Apply Here](https://www.usajobs.gov:443/job/893791400) |
 | [IT Specialist (INFOSEC)](https://www.usajobs.gov:443/job/895181800) | Multiple Locations | 2026-12-11 | [Apply Here](https://www.usajobs.gov:443/job/895181800) |
@@ -224,6 +229,7 @@ Welcome to the USAJobs listings page! Here you will find the most recent federal
 | [IT Cybersecurity Specialist (INFOSEC)](https://www.usajobs.gov:443/job/895118400) | Fort Meade, Maryland | 2026-12-14 | [Apply Here](https://www.usajobs.gov:443/job/895118400) |
 | [Financial Management Analyst](https://www.usajobs.gov:443/job/894188000) | Fort Meade, Maryland | 2026-12-10 | [Apply Here](https://www.usajobs.gov:443/job/894188000) |
 | [Supervisory IT Specialist (Security)](https://www.usajobs.gov:443/job/894000800) | McClellan, California | 2026-12-14 | [Apply Here](https://www.usajobs.gov:443/job/894000800) |
+| [SUPERVISORY CYBER WORKFORCE DEVELOPMENT ANALYST](https://www.usajobs.gov:443/job/895154100) | Fort Meade, Maryland | 2026-12-10 | [Apply Here](https://www.usajobs.gov:443/job/895154100) |
 | [Security Specialist](https://www.usajobs.gov:443/job/894517700) | Columbia, Maryland | 2026-12-12 | [Apply Here](https://www.usajobs.gov:443/job/894517700) |
 | [Management and Program Analyst](https://www.usajobs.gov:443/job/894098000) | Columbia, Maryland | 2026-12-10 | [Apply Here](https://www.usajobs.gov:443/job/894098000) |
 | [Supervisory Human Resources Specialist (Military)](https://www.usajobs.gov:443/job/894892800) | Fort Meade, Maryland | 2026-12-12 | [Apply Here](https://www.usajobs.gov:443/job/894892800) |
@@ -237,13 +243,14 @@ Welcome to the USAJobs listings page! Here you will find the most recent federal
 | [IT Specialist (Network)](https://www.usajobs.gov:443/job/894714500) | Fort Huachuca, Arizona | 2026-12-22 | [Apply Here](https://www.usajobs.gov:443/job/894714500) |
 | [TELECOMMUNICATIONS SPECIALIST](https://www.usajobs.gov:443/job/894620100) | Sigonella Sicily, Italy | 2026-12-07 | [Apply Here](https://www.usajobs.gov:443/job/894620100) |
 | [Attorney-Adviser (General)](https://www.usajobs.gov:443/job/893920100) | Fort Meade, Maryland | 2026-12-09 | [Apply Here](https://www.usajobs.gov:443/job/893920100) |
+| [Criminal Investigator](https://www.usajobs.gov:443/job/895095700) | Augusta, Georgia | 2026-12-14 | [Apply Here](https://www.usajobs.gov:443/job/895095700) |
+| [Criminal Investigator](https://www.usajobs.gov:443/job/895095800) | Augusta, Georgia | 2026-12-14 | [Apply Here](https://www.usajobs.gov:443/job/895095800) |
+| [Criminal Investigator](https://www.usajobs.gov:443/job/895149400) | Fort Meade, Maryland | 2026-12-14 | [Apply Here](https://www.usajobs.gov:443/job/895149400) |
 | [Mechanical Engineer](https://www.usajobs.gov:443/job/894753400) | Tobyhanna, Pennsylvania | 2026-12-07 | [Apply Here](https://www.usajobs.gov:443/job/894753400) |
 | [Security Specialist](https://www.usajobs.gov:443/job/894516000) | Columbia, Maryland | 2026-12-12 | [Apply Here](https://www.usajobs.gov:443/job/894516000) |
-| [Management and Program Analyst](https://www.usajobs.gov:443/job/894098100) | Columbia, Maryland | 2026-12-10 | [Apply Here](https://www.usajobs.gov:443/job/894098100) |
-| [Technical Writer-Editor](https://www.usajobs.gov:443/job/894847000) | Multiple Locations | 2026-12-10 | [Apply Here](https://www.usajobs.gov:443/job/894847000) |
-| [SUPERVISORY LOGISTICS MANAGEMENT SPECIALIST](https://www.usajobs.gov:443/job/895194300) | Fort Gordon, Georgia | 2026-12-11 | [Apply Here](https://www.usajobs.gov:443/job/895194300) |
-| [Supervisory IT Specialist (Policy and Planning)](https://www.usajobs.gov:443/job/894800700) | Fort Knox, Kentucky | 2026-12-11 | [Apply Here](https://www.usajobs.gov:443/job/894800700) |
 | [Lead IT Cybersecurity Specialist (InfoSec)](https://www.usajobs.gov:443/job/894990600) | Multiple Locations | 2026-12-14 | [Apply Here](https://www.usajobs.gov:443/job/894990600) |
+| [Engineer/Developer - Capabilities Development Specialist](https://www.usajobs.gov:443/job/895207800) | Fort Meade, Maryland | 2026-12-14 | [Apply Here](https://www.usajobs.gov:443/job/895207800) |
+| [Engineer/Developer - Capabilities Development Specialist](https://www.usajobs.gov:443/job/895209300) | Fort Meade, Maryland | 2026-12-14 | [Apply Here](https://www.usajobs.gov:443/job/895209300) |
 | [Civil Engineer](https://www.usajobs.gov:443/job/892807900) | New Orleans, Louisiana | 2026-12-09 | [Apply Here](https://www.usajobs.gov:443/job/892807900) |
 | [Medical Supply Technician - Advanced](https://www.usajobs.gov:443/job/894499200) | Aurora, Colorado | 2026-12-09 | [Apply Here](https://www.usajobs.gov:443/job/894499200) |
 | [Medical Supply Technician - Advanced](https://www.usajobs.gov:443/job/894499300) | Aurora, Colorado | 2026-12-09 | [Apply Here](https://www.usajobs.gov:443/job/894499300) |
@@ -257,12 +264,13 @@ Welcome to the USAJobs listings page! Here you will find the most recent federal
 | [Biomedical Equipment Support Specialist (Information Systems)](https://www.usajobs.gov:443/job/895019500) | Amarillo, Texas | 2026-12-07 | [Apply Here](https://www.usajobs.gov:443/job/895019500) |
 | [ENTERPRISE INFORMATION SYSTEMS SECURITY OPERATOR (ISSO)](https://www.usajobs.gov:443/job/894294700) | Washington Navy Yard, District of Columbia | 2026-12-07 | [Apply Here](https://www.usajobs.gov:443/job/894294700) |
 | [IT CYBERSECURITY SPECIALIST (SYSANALYSIS/INFOSEC)](https://www.usajobs.gov:443/job/895076900) | Pearl Harbor, Hawaii | 2026-12-11 | [Apply Here](https://www.usajobs.gov:443/job/895076900) |
+| [Systems Engineer](https://www.usajobs.gov:443/job/894893700) | Fort Meade, Maryland | 2026-12-14 | [Apply Here](https://www.usajobs.gov:443/job/894893700) |
+| [Systems Engineer](https://www.usajobs.gov:443/job/894894000) | Fort Meade, Maryland | 2026-12-14 | [Apply Here](https://www.usajobs.gov:443/job/894894000) |
 | [INFORMATION TECHNOLOGY SPECIALIST (INFOSEC)](https://www.usajobs.gov:443/job/893768400) | Eielson AFB, Alaska | 2026-12-10 | [Apply Here](https://www.usajobs.gov:443/job/893768400) |
 | [IT SPECIALIST (SYSADMIN)](https://www.usajobs.gov:443/job/890805500) | Multiple Locations | 2027-11-01 | [Apply Here](https://www.usajobs.gov:443/job/890805500) |
 | [Foreign Service Diplomatic Technology Officer (FP 2885)](https://www.usajobs.gov:443/job/887136000) | Department of State Posts - Overseas and Domestic | 2027-03-31 | [Apply Here](https://www.usajobs.gov:443/job/887136000) |
-| [Data Scientist](https://www.usajobs.gov:443/job/892118600) | Fort Huachuca, Arizona | 2026-12-10 | [Apply Here](https://www.usajobs.gov:443/job/892118600) |
-| [SUPV IT SPECIALIST (PLCYPLN)](https://www.usajobs.gov:443/job/894577600) | Mansfield, Ohio | 2026-12-30 | [Apply Here](https://www.usajobs.gov:443/job/894577600) |
 | [Senior Incident Response Lead](https://www.usajobs.gov:443/job/895228500) | Multiple Locations | 2026-12-17 | [Apply Here](https://www.usajobs.gov:443/job/895228500) |
+| [Cybersecurity Principal Specialist - Threat Hunt & Incident Response/Network Forensics #5302](https://www.usajobs.gov:443/job/894363900) | Washington, District of Columbia | 2026-12-10 | [Apply Here](https://www.usajobs.gov:443/job/894363900) |
 | [Supervisory IT Specialist (Security)](https://www.usajobs.gov:443/job/893957200) | Washington, District of Columbia | 2026-12-08 | [Apply Here](https://www.usajobs.gov:443/job/893957200) |
 | [Senior Emergency Response Coordinator](https://www.usajobs.gov:443/job/894107500) | Rockville, Maryland | 2026-12-18 | [Apply Here](https://www.usajobs.gov:443/job/894107500) |
 | [SUPERVISORY HAZARDOUS MATERIALS SPECIALIST](https://www.usajobs.gov:443/job/895122200) | Washington, District of Columbia | 2026-12-24 | [Apply Here](https://www.usajobs.gov:443/job/895122200) |
@@ -299,6 +307,7 @@ Welcome to the USAJobs listings page! Here you will find the most recent federal
 | [Engineering Technician (Civil)](https://www.usajobs.gov:443/job/892448400) | Multiple Locations | 2026-12-10 | [Apply Here](https://www.usajobs.gov:443/job/892448400) |
 | [Engineering Technician (Civil)](https://www.usajobs.gov:443/job/892436800) | Multiple Locations | 2026-12-10 | [Apply Here](https://www.usajobs.gov:443/job/892436800) |
 | [Engineering Technician (Civil)](https://www.usajobs.gov:443/job/892447500) | Multiple Locations | 2026-12-10 | [Apply Here](https://www.usajobs.gov:443/job/892447500) |
+| [SUPERVISORY ELECTRICAL ENGINEER](https://www.usajobs.gov:443/job/895113800) | Kittery, Maine | 2026-12-21 | [Apply Here](https://www.usajobs.gov:443/job/895113800) |
 | [Engineering Technician (Civil)](https://www.usajobs.gov:443/job/893017300) | Concord, Massachusetts | 2026-12-14 | [Apply Here](https://www.usajobs.gov:443/job/893017300) |
 | [GENERAL ENGINEERING](https://www.usajobs.gov:443/job/894007400) | New Castle, Delaware | 2026-12-14 | [Apply Here](https://www.usajobs.gov:443/job/894007400) |
 | [ENGINEERING TECHNICIAN](https://www.usajobs.gov:443/job/894917900) | March AFB, California | 2026-12-10 | [Apply Here](https://www.usajobs.gov:443/job/894917900) |
@@ -311,7 +320,6 @@ Welcome to the USAJobs listings page! Here you will find the most recent federal
 | [ENGINEERING TECHNICIAN](https://www.usajobs.gov:443/job/894291900) | Pearl Harbor Naval Base, Oahu, Hawaii | 2027-11-30 | [Apply Here](https://www.usajobs.gov:443/job/894291900) |
 | [ENGINEERING TECHNICIAN](https://www.usajobs.gov:443/job/894442600) | Point Mugu, California | 2026-12-10 | [Apply Here](https://www.usajobs.gov:443/job/894442600) |
 | [Fire Research Engineering Technician](https://www.usajobs.gov:443/job/893403300) | Gaithersburg, Maryland | 2026-12-11 | [Apply Here](https://www.usajobs.gov:443/job/893403300) |
-| [Mechanical Engineering](https://www.usajobs.gov:443/job/894180600) | Fort Stewart, Georgia | 2026-12-10 | [Apply Here](https://www.usajobs.gov:443/job/894180600) |
 | [General Engineer (Senior General Engineer)](https://www.usajobs.gov:443/job/895233700) | Oklahoma City, Oklahoma | 2026-12-17 | [Apply Here](https://www.usajobs.gov:443/job/895233700) |
 | [GENERAL ENGINEER](https://www.usajobs.gov:443/job/894293600) | Hickam AFB, Hawaii | 2026-12-11 | [Apply Here](https://www.usajobs.gov:443/job/894293600) |
 | [ENGINEERING EQUIPMENT OPERATOR](https://www.usajobs.gov:443/job/895188600) | Goodfellow AFB, Texas | 2026-12-11 | [Apply Here](https://www.usajobs.gov:443/job/895188600) |
@@ -321,6 +329,7 @@ Welcome to the USAJobs listings page! Here you will find the most recent federal
 | [GENERAL ENGINEER](https://www.usajobs.gov:443/job/894287400) | Pentagon, Arlington, Virginia | 2026-12-11 | [Apply Here](https://www.usajobs.gov:443/job/894287400) |
 | [Civil Engineer](https://www.usajobs.gov:443/job/893865000) | Helena, Montana | 2026-12-11 | [Apply Here](https://www.usajobs.gov:443/job/893865000) |
 | [Civil Engineer](https://www.usajobs.gov:443/job/893865800) | Helena, Montana | 2026-12-11 | [Apply Here](https://www.usajobs.gov:443/job/893865800) |
+| [ENGINEER](https://www.usajobs.gov:443/job/895434700) | Washington Navy Yard, District of Columbia | 2026-12-14 | [Apply Here](https://www.usajobs.gov:443/job/895434700) |
 | [GENERAL ENGINEER](https://www.usajobs.gov:443/job/894231300) | Pearl Harbor Naval Base, Oahu, Hawaii | 2026-12-07 | [Apply Here](https://www.usajobs.gov:443/job/894231300) |
 | [General Engineer](https://www.usajobs.gov:443/job/893162200) | Multiple Locations | 2026-12-07 | [Apply Here](https://www.usajobs.gov:443/job/893162200) |
 | [ENGINEER](https://www.usajobs.gov:443/job/895159700) | Washington Navy Yard, District of Columbia | 2026-12-10 | [Apply Here](https://www.usajobs.gov:443/job/895159700) |
@@ -328,14 +337,14 @@ Welcome to the USAJobs listings page! Here you will find the most recent federal
 | [General Engineer](https://www.usajobs.gov:443/job/894314900) | Richland, Washington | 2026-12-07 | [Apply Here](https://www.usajobs.gov:443/job/894314900) |
 | [Data Engineer](https://www.usajobs.gov:443/job/759326100) | Washington, District of Columbia | 2027-01-31 | [Apply Here](https://www.usajobs.gov:443/job/759326100) |
 | [Civil Engineer](https://www.usajobs.gov:443/job/895065700) | Chicago, Illinois | 2026-12-10 | [Apply Here](https://www.usajobs.gov:443/job/895065700) |
+| [ENGINEER/SCIENTIST](https://www.usajobs.gov:443/job/895452000) | Naval Base Newport, Rhode Island | 2026-12-21 | [Apply Here](https://www.usajobs.gov:443/job/895452000) |
 | [GENERAL ENGINEER (Title 32)](https://www.usajobs.gov:443/job/891356900) | Sioux Falls, South Dakota | 2027-02-01 | [Apply Here](https://www.usajobs.gov:443/job/891356900) |
 | [Healthcare Engineer](https://www.usajobs.gov:443/job/891672000) | Birmingham, Alabama | 2027-02-06 | [Apply Here](https://www.usajobs.gov:443/job/891672000) |
 | [ENVIRONMENTAL ENGINEER](https://www.usajobs.gov:443/job/894379200) | Naval Air Station Jacksonville, Florida | 2026-12-08 | [Apply Here](https://www.usajobs.gov:443/job/894379200) |
 | [General Engineer](https://www.usajobs.gov:443/job/894827300) | Washington, District of Columbia | 2026-12-16 | [Apply Here](https://www.usajobs.gov:443/job/894827300) |
 | [Supervisory Architect/Civil Engineer/Mechanical Engineer/Electrical Engineer](https://www.usajobs.gov:443/job/894847600) | Israel, Israel | 2026-12-21 | [Apply Here](https://www.usajobs.gov:443/job/894847600) |
 | [Electronics Engineer](https://www.usajobs.gov:443/job/893727000) | Washington, District of Columbia | 2026-12-08 | [Apply Here](https://www.usajobs.gov:443/job/893727000) |
-| [Electronics Engineer](https://www.usajobs.gov:443/job/893754500) | Washington, District of Columbia | 2026-12-08 | [Apply Here](https://www.usajobs.gov:443/job/893754500) |
-| [GENERAL ENGINEER (Title 5)](https://www.usajobs.gov:443/job/891354800) | Sioux Falls, South Dakota | 2027-02-01 | [Apply Here](https://www.usajobs.gov:443/job/891354800) |
+| [Mechanical Engineering](https://www.usajobs.gov:443/job/894180600) | Fort Stewart, Georgia | 2026-12-10 | [Apply Here](https://www.usajobs.gov:443/job/894180600) |
 | [ENGINEERING TECHNICIAN (MECHANICAL)](https://www.usajobs.gov:443/job/895246400) | Keyport, Washington | 2026-12-14 | [Apply Here](https://www.usajobs.gov:443/job/895246400) |
 | [ENGINEERING TECHNICIAN (MECHANICAL)](https://www.usajobs.gov:443/job/895061000) | Keyport, Washington | 2026-12-14 | [Apply Here](https://www.usajobs.gov:443/job/895061000) |
 | [Engineering Technician (Mechanical)](https://www.usajobs.gov:443/job/893551300) | Texarkana, Texas | 2026-12-10 | [Apply Here](https://www.usajobs.gov:443/job/893551300) |
@@ -359,7 +368,7 @@ Welcome to the USAJobs listings page! Here you will find the most recent federal
 | [MECHANICAL ENGINEER](https://www.usajobs.gov:443/job/895209800) | Homestead AFB, Florida | 2026-12-10 | [Apply Here](https://www.usajobs.gov:443/job/895209800) |
 | [MECHANICAL ENGINEER](https://www.usajobs.gov:443/job/878979700) | Naval Air Station Jacksonville, Florida | 2027-01-29 | [Apply Here](https://www.usajobs.gov:443/job/878979700) |
 | [Mechanical Engineer](https://www.usajobs.gov:443/job/887032000) | Lackland AFB, Texas | 2027-09-30 | [Apply Here](https://www.usajobs.gov:443/job/887032000) |
-| [INTERDISCIPLINARY-AEROSPACE/ ELECTRONICS/MECHANICAL ENGINEER](https://www.usajobs.gov:443/job/894859900) | Wright-Patterson AFB, Ohio | 2026-12-10 | [Apply Here](https://www.usajobs.gov:443/job/894859900) |
+| [Supervisory Engineer (Electrical/Mechanical)](https://www.usajobs.gov:443/job/884815000) | New York, New York | 2026-12-21 | [Apply Here](https://www.usajobs.gov:443/job/884815000) |
 | [Electrical Engineering Technician](https://www.usajobs.gov:443/job/895083900) | Washington, District of Columbia | 2026-12-17 | [Apply Here](https://www.usajobs.gov:443/job/895083900) |
 | [Electrical Engineering Technician](https://www.usajobs.gov:443/job/895084900) | Washington, District of Columbia | 2026-12-17 | [Apply Here](https://www.usajobs.gov:443/job/895084900) |
 | [Electrical Engineer](https://www.usajobs.gov:443/job/892133900) | Walla Walla, Washington | 2026-12-08 | [Apply Here](https://www.usajobs.gov:443/job/892133900) |
@@ -384,10 +393,10 @@ Welcome to the USAJobs listings page! Here you will find the most recent federal
 | [Lead Electrical Engineer](https://www.usajobs.gov:443/job/891444000) | Mobile, Alabama | 2026-12-11 | [Apply Here](https://www.usajobs.gov:443/job/891444000) |
 | [Electrical Engineer](https://www.usajobs.gov:443/job/894271500) | Rock Island, Illinois | 2026-12-17 | [Apply Here](https://www.usajobs.gov:443/job/894271500) |
 | [Electrical Engineer](https://www.usajobs.gov:443/job/895259900) | Multiple Locations | 2026-12-14 | [Apply Here](https://www.usajobs.gov:443/job/895259900) |
-| [ELECTRICAL ENGINEER](https://www.usajobs.gov:443/job/893629000) | Bridgeport, Washington | 2026-12-11 | [Apply Here](https://www.usajobs.gov:443/job/893629000) |
 | [Interdisciplinary (Civil Engineering)](https://www.usajobs.gov:443/job/894890600) | Springfield, Ohio | 2027-01-01 | [Apply Here](https://www.usajobs.gov:443/job/894890600) |
 | [ENGINEERING TECHNICIAN (CIVIL) (TITLE 32)](https://www.usajobs.gov:443/job/894063200) | Camp Blanding, Florida | 2026-12-28 | [Apply Here](https://www.usajobs.gov:443/job/894063200) |
 | [Engineering Technician (Civil)](https://www.usajobs.gov:443/job/894516400) | Okay, Oklahoma | 2026-12-10 | [Apply Here](https://www.usajobs.gov:443/job/894516400) |
+| [Civil Engineer](https://www.usajobs.gov:443/job/895330700) | Multiple Locations | 2026-12-21 | [Apply Here](https://www.usajobs.gov:443/job/895330700) |
 | [Civil Engineer](https://www.usajobs.gov:443/job/892234200) | Aberdeen Proving Ground, Maryland | 2026-12-07 | [Apply Here](https://www.usajobs.gov:443/job/892234200) |
 | [Civil Engineer](https://www.usajobs.gov:443/job/895009600) | Multiple Locations | 2026-12-14 | [Apply Here](https://www.usajobs.gov:443/job/895009600) |
 | [Supervisory Civil Engineer](https://www.usajobs.gov:443/job/895293900) | Chicago, Illinois | 2026-12-14 | [Apply Here](https://www.usajobs.gov:443/job/895293900) |
@@ -402,7 +411,6 @@ Welcome to the USAJobs listings page! Here you will find the most recent federal
 | [Civil Engineer](https://www.usajobs.gov:443/job/894734100) | Tobyhanna, Pennsylvania | 2027-06-02 | [Apply Here](https://www.usajobs.gov:443/job/894734100) |
 | [Civil Engineer](https://www.usajobs.gov:443/job/892807900) | New Orleans, Louisiana | 2026-12-09 | [Apply Here](https://www.usajobs.gov:443/job/892807900) |
 | [Civil Engineer (Concrete Materials)](https://www.usajobs.gov:443/job/893994400) | Multiple Locations | 2026-12-08 | [Apply Here](https://www.usajobs.gov:443/job/893994400) |
-| [CIVIL ENGINEER](https://www.usajobs.gov:443/job/895123300) | Jacksonville, Florida | 2026-12-17 | [Apply Here](https://www.usajobs.gov:443/job/895123300) |
 | [ENGINEERING TECHNICIAN (CHEMICAL)](https://www.usajobs.gov:443/job/894909000) | Naval Air Station San Diego, California | 2026-12-09 | [Apply Here](https://www.usajobs.gov:443/job/894909000) |
 | [GENERAL ENGINEER](https://www.usajobs.gov:443/job/895416900) | Quantico, Virginia | 2027-01-04 | [Apply Here](https://www.usajobs.gov:443/job/895416900) |
 | [INTERDISCIPLINARY ENGINEER](https://www.usajobs.gov:443/job/894714400) | Naval Shipyard, Portsmouth, Virginia | 2026-12-11 | [Apply Here](https://www.usajobs.gov:443/job/894714400) |
@@ -429,6 +437,7 @@ Welcome to the USAJobs listings page! Here you will find the most recent federal
 | [Aerospace Engineer-DIRECT HIRE AUTHORITY](https://www.usajobs.gov:443/job/885749700) | Wright-Patterson AFB, Ohio | 2027-01-20 | [Apply Here](https://www.usajobs.gov:443/job/885749700) |
 | [Public Notice for Aerospace Engineer (Direct Hire)](https://www.usajobs.gov:443/job/852274600) | May be filled in various FAA duty locations | 2026-12-11 | [Apply Here](https://www.usajobs.gov:443/job/852274600) |
 | [Supervisory Engineer NH-0861-04 - Direct Hiring Authority](https://www.usajobs.gov:443/job/888243400) | Wright-Patterson AFB, Ohio | 2027-02-05 | [Apply Here](https://www.usajobs.gov:443/job/888243400) |
+| [INTERDISCIPLINARY-AEROSPACE/ ELECTRONICS/MECHANICAL ENGINEER](https://www.usajobs.gov:443/job/894859900) | Wright-Patterson AFB, Ohio | 2026-12-10 | [Apply Here](https://www.usajobs.gov:443/job/894859900) |
 | [Aerospace Engineer (COS Program Manager)](https://www.usajobs.gov:443/job/895034700) | Multiple Locations | 2026-12-16 | [Apply Here](https://www.usajobs.gov:443/job/895034700) |
 | [Aerospace Engineer (COS Program Manager)](https://www.usajobs.gov:443/job/895034900) | Multiple Locations | 2026-12-16 | [Apply Here](https://www.usajobs.gov:443/job/895034900) |
 | [INTERDISCIPLINARY ENGINEER (MISSILE BODY INTEGRATION)](https://www.usajobs.gov:443/job/894172100) | Tucson, Arizona | 2026-12-08 | [Apply Here](https://www.usajobs.gov:443/job/894172100) |
@@ -479,6 +488,7 @@ Welcome to the USAJobs listings page! Here you will find the most recent federal
 | [INTERDISCIPLINARY COMMUNITY PLANNER/ENGINEER/ARCHITECT](https://www.usajobs.gov:443/job/895434600) | Guantanamo Bay, Cuba | 2026-12-09 | [Apply Here](https://www.usajobs.gov:443/job/895434600) |
 | [SUPERVISORY COMMUNITY PLANNER/ GENERAL ENGINEER/ ARCHITECT/ CIVIL ENGINEER/ INDUSTRIAL ENGINEER](https://www.usajobs.gov:443/job/895281800) | Guantanamo Bay, Cuba | 2026-12-10 | [Apply Here](https://www.usajobs.gov:443/job/895281800) |
 | [Lead Interdisciplinary](https://www.usajobs.gov:443/job/895280800) | New Orleans, Louisiana | 2026-12-17 | [Apply Here](https://www.usajobs.gov:443/job/895280800) |
+| [SUPERVISORY INTERDISCIPLINARY](https://www.usajobs.gov:443/job/895344100) | Naval Air Station Pensacola, Florida | 2026-12-11 | [Apply Here](https://www.usajobs.gov:443/job/895344100) |
 | [INTERDISCIPLINARY ENGINEER / NAVAL ARCHITECT](https://www.usajobs.gov:443/job/895083500) | Pearl Harbor Naval Base, Oahu, Hawaii | 2027-11-30 | [Apply Here](https://www.usajobs.gov:443/job/895083500) |
 | [Marine Machinery Mechanic](https://www.usajobs.gov:443/job/893998200) | Boston, Massachusetts | 2026-12-10 | [Apply Here](https://www.usajobs.gov:443/job/893998200) |
 | [Marine Machinery Mechanic](https://www.usajobs.gov:443/job/893998500) | Boston, Massachusetts | 2026-12-10 | [Apply Here](https://www.usajobs.gov:443/job/893998500) |
@@ -488,11 +498,12 @@ Welcome to the USAJobs listings page! Here you will find the most recent federal
 | [Safety and Occupational Health Specialist](https://www.usajobs.gov:443/job/894398800) | Albuquerque, New Mexico | 2026-12-07 | [Apply Here](https://www.usajobs.gov:443/job/894398800) |
 | [Industrial Hygienist](https://www.usajobs.gov:443/job/894273200) | Tripler Army Medical Center, Hawaii | 2026-12-07 | [Apply Here](https://www.usajobs.gov:443/job/894273200) |
 | [INDUSTRIAL HYGIENIST](https://www.usajobs.gov:443/job/894733000) | Camp Pendleton, California | 2026-12-07 | [Apply Here](https://www.usajobs.gov:443/job/894733000) |
-| [Electronic Industrial Controls Mechanic](https://www.usajobs.gov:443/job/895001100) | Gainesville, Florida | 2026-12-07 | [Apply Here](https://www.usajobs.gov:443/job/895001100) |
 | [Interdisciplinary Engineer](https://www.usajobs.gov:443/job/893910600) | McClellan, California | 2026-12-14 | [Apply Here](https://www.usajobs.gov:443/job/893910600) |
+| [INDUSTRIAL SPECIALIST](https://www.usajobs.gov:443/job/895183200) | Patuxent River, Maryland | 2026-12-09 | [Apply Here](https://www.usajobs.gov:443/job/895183200) |
 | [INTERDISCIPLINARY ENGINEER](https://www.usajobs.gov:443/job/861692500) | Naval Support Activity, Mechanicsburg, Pennsylvania | 2026-12-31 | [Apply Here](https://www.usajobs.gov:443/job/861692500) |
 | [SUPERVISORY INTERDISCIPLINARY](https://www.usajobs.gov:443/job/895101000) | Tobyhanna, Pennsylvania | 2026-12-15 | [Apply Here](https://www.usajobs.gov:443/job/895101000) |
 | [SUPERVISORY GENERAL ENGINEER (MISSILE INTEGRATION SECTION HEAD)](https://www.usajobs.gov:443/job/894154900) | Tucson, Arizona | 2026-12-08 | [Apply Here](https://www.usajobs.gov:443/job/894154900) |
+| [GENERAL ENGINEER (Title 5)](https://www.usajobs.gov:443/job/891354800) | Sioux Falls, South Dakota | 2027-02-01 | [Apply Here](https://www.usajobs.gov:443/job/891354800) |
 | [INTERDISCIPLINARY ENGINEER/ SCIENTIST](https://www.usajobs.gov:443/job/888134800) | Multiple Locations | 2027-10-07 | [Apply Here](https://www.usajobs.gov:443/job/888134800) |
 | [Program Analyst](https://www.usajobs.gov:443/job/894640500) | Multiple Locations | 2026-12-10 | [Apply Here](https://www.usajobs.gov:443/job/894640500) |
 | [Machinist](https://www.usajobs.gov:443/job/893989200) | Denver, Colorado | 2026-12-08 | [Apply Here](https://www.usajobs.gov:443/job/893989200) |
@@ -500,7 +511,6 @@ Welcome to the USAJobs listings page! Here you will find the most recent federal
 | [Industrial Specialist (Machinery)](https://www.usajobs.gov:443/job/894644400) | Denver, Colorado | 2026-12-15 | [Apply Here](https://www.usajobs.gov:443/job/894644400) |
 | [Deputy Director, Facilities, Test and Center Operations Directorate](https://www.usajobs.gov:443/job/894153900) | Brook Park, Ohio | 2026-12-14 | [Apply Here](https://www.usajobs.gov:443/job/894153900) |
 | [Director of Engineering & Technical Management](https://www.usajobs.gov:443/job/895295400) | Tinker AFB, Oklahoma | 2026-12-18 | [Apply Here](https://www.usajobs.gov:443/job/895295400) |
-| [INTERDISCIPLINARY ENGINEER](https://www.usajobs.gov:443/job/856990600) | Bremerton, Washington | 2027-02-08 | [Apply Here](https://www.usajobs.gov:443/job/856990600) |
 
 ## Data Science Jobs
 
@@ -519,18 +529,18 @@ Welcome to the USAJobs listings page! Here you will find the most recent federal
 | [FUL - Data Scientist](https://www.usajobs.gov:443/job/894851500) | Lakewood, Colorado | 2026-12-08 | [Apply Here](https://www.usajobs.gov:443/job/894851500) |
 | [Supervisory Data Scientist](https://www.usajobs.gov:443/job/895097400) | Washington, District of Columbia | 2026-12-08 | [Apply Here](https://www.usajobs.gov:443/job/895097400) |
 | [MULTIDISCIPLINARY (ENGINEER/SCIENTIST)](https://www.usajobs.gov:443/job/895232800) | NIWC LANT Charleston, South Carolina | 2026-12-11 | [Apply Here](https://www.usajobs.gov:443/job/895232800) |
+| [DATA SCIENTIST](https://www.usajobs.gov:443/job/895374200) | Peterson AFB, Colorado | 2026-12-17 | [Apply Here](https://www.usajobs.gov:443/job/895374200) |
 | [ENGINEER/SCIENTIST](https://www.usajobs.gov:443/job/895014100) | Corona, California | 2026-12-07 | [Apply Here](https://www.usajobs.gov:443/job/895014100) |
 | [Interdisciplinary](https://www.usajobs.gov:443/job/894950000) | Aberdeen Proving Ground, Maryland | 2026-12-08 | [Apply Here](https://www.usajobs.gov:443/job/894950000) |
 | [ENGINEER/SCIENTIST](https://www.usajobs.gov:443/job/895356900) | Multiple Locations | 2027-12-03 | [Apply Here](https://www.usajobs.gov:443/job/895356900) |
 | [Interdisciplinary(MechEngrAeroEngrElecEngrOpsResAnalystMathDataSciPhySciPhysicist](https://www.usajobs.gov:443/job/895215900) | Charlottesville, Virginia | 2026-12-08 | [Apply Here](https://www.usajobs.gov:443/job/895215900) |
 | [Associate Data Analytics Officer](https://www.usajobs.gov:443/job/894194700) | Alexandria, Virginia | 2026-12-07 | [Apply Here](https://www.usajobs.gov:443/job/894194700) |
+| [Systems Engineer](https://www.usajobs.gov:443/job/894893700) | Fort Meade, Maryland | 2026-12-14 | [Apply Here](https://www.usajobs.gov:443/job/894893700) |
 | [Data Engineer](https://www.usajobs.gov:443/job/759326100) | Washington, District of Columbia | 2027-01-31 | [Apply Here](https://www.usajobs.gov:443/job/759326100) |
+| [Systems Engineer](https://www.usajobs.gov:443/job/894894000) | Fort Meade, Maryland | 2026-12-14 | [Apply Here](https://www.usajobs.gov:443/job/894894000) |
 | [Technical Research, Development and Engineering Officer](https://www.usajobs.gov:443/job/883591300) | Washington, District of Columbia | 2027-01-31 | [Apply Here](https://www.usajobs.gov:443/job/883591300) |
 | [Biological Science Laboratory Technician](https://www.usajobs.gov:443/job/894983500) | Ames, Iowa | 2026-12-14 | [Apply Here](https://www.usajobs.gov:443/job/894983500) |
 | [Technical Careers](https://www.usajobs.gov:443/job/839081400) | Washington, District of Columbia | 2027-01-31 | [Apply Here](https://www.usajobs.gov:443/job/839081400) |
-| [Health Analyst](https://www.usajobs.gov:443/job/892500600) | Washington, District of Columbia | 2026-12-18 | [Apply Here](https://www.usajobs.gov:443/job/892500600) |
-| [BIOLOGICAL SCIENCE TECHNICIAN](https://www.usajobs.gov:443/job/894953500) | Twentynine Palms, California | 2026-12-07 | [Apply Here](https://www.usajobs.gov:443/job/894953500) |
-| [Cryptologic Intelligence Analyst](https://www.usajobs.gov:443/job/894117600) | Multiple Locations | 2026-12-08 | [Apply Here](https://www.usajobs.gov:443/job/894117600) |
 | [Data Scientist](https://www.usajobs.gov:443/job/856629100) | Woodlawn, Maryland | 2026-12-31 | [Apply Here](https://www.usajobs.gov:443/job/856629100) |
 | [Student Trainee (Data Scientist) Pathways Intern](https://www.usajobs.gov:443/job/893042500) | Multiple Locations | 2026-12-15 | [Apply Here](https://www.usajobs.gov:443/job/893042500) |
 | [Clinical Laboratory Scientist](https://www.usajobs.gov:443/job/889968000) | Iowa City, Iowa | 2027-01-25 | [Apply Here](https://www.usajobs.gov:443/job/889968000) |
@@ -539,9 +549,8 @@ Welcome to the USAJobs listings page! Here you will find the most recent federal
 | [Clinical Lab Scientist](https://www.usajobs.gov:443/job/890860500) | Louisville, Kentucky | 2027-09-30 | [Apply Here](https://www.usajobs.gov:443/job/890860500) |
 | [Clinical Lab Scientist](https://www.usajobs.gov:443/job/894276200) | Louisville, Kentucky | 2026-12-07 | [Apply Here](https://www.usajobs.gov:443/job/894276200) |
 | [SUPERVISORY ENGINEER/SCIENTIST or MANAGER](https://www.usajobs.gov:443/job/895235400) | Naval Base Newport, Rhode Island | 2026-12-17 | [Apply Here](https://www.usajobs.gov:443/job/895235400) |
+| [ENGINEER/SCIENTIST](https://www.usajobs.gov:443/job/895452000) | Naval Base Newport, Rhode Island | 2026-12-21 | [Apply Here](https://www.usajobs.gov:443/job/895452000) |
 | [SUPERVISORY ENGINEER/SCIENTIST](https://www.usajobs.gov:443/job/895236000) | Naval Base Newport, Rhode Island | 2026-12-14 | [Apply Here](https://www.usajobs.gov:443/job/895236000) |
-| [ENGINEER OR SCIENTIST](https://www.usajobs.gov:443/job/894407700) | Naval Base Newport, Rhode Island | 2026-12-09 | [Apply Here](https://www.usajobs.gov:443/job/894407700) |
-| [Lead Clinical Laboratory Scientist (Education Debt Reduction Program)](https://www.usajobs.gov:443/job/894510200) | McAllen, Texas | 2026-12-14 | [Apply Here](https://www.usajobs.gov:443/job/894510200) |
 | [IT Specialist (Artificial Intelligence)](https://www.usajobs.gov:443/job/894577000) | Location Negotiable After Selection | 2026-12-07 | [Apply Here](https://www.usajobs.gov:443/job/894577000) |
 | [OPERATIONS RESEARCH ANALYST](https://www.usajobs.gov:443/job/888910500) | Naval Base, Norfolk, Virginia | 2026-12-22 | [Apply Here](https://www.usajobs.gov:443/job/888910500) |
 | [Deputy Chief Data & Analytics Officer](https://www.usajobs.gov:443/job/894019300) | Washington, District of Columbia | 2026-12-07 | [Apply Here](https://www.usajobs.gov:443/job/894019300) |
@@ -570,7 +579,6 @@ Welcome to the USAJobs listings page! Here you will find the most recent federal
 | [Pharmacy Aid](https://www.usajobs.gov:443/job/890160100) | Multiple Locations | 2026-12-31 | [Apply Here](https://www.usajobs.gov:443/job/890160100) |
 | [Pharmacy Aid](https://www.usajobs.gov:443/job/891150500) | Multiple Locations | 2026-12-31 | [Apply Here](https://www.usajobs.gov:443/job/891150500) |
 | [Recreation Aid](https://www.usajobs.gov:443/job/886451600) | Edwards AFB, California | 2026-12-07 | [Apply Here](https://www.usajobs.gov:443/job/886451600) |
-| [RECREATION AID](https://www.usajobs.gov:443/job/886984900) | Ellsworth AFB, South Dakota | 2026-12-06 | [Apply Here](https://www.usajobs.gov:443/job/886984900) |
 | [Recreation Aid](https://www.usajobs.gov:443/job/887812400) | Eielson AFB, Alaska | 2027-04-07 | [Apply Here](https://www.usajobs.gov:443/job/887812400) |
 | [Airplane Pilot](https://www.usajobs.gov:443/job/888573200) | Multiple Locations | 2026-12-31 | [Apply Here](https://www.usajobs.gov:443/job/888573200) |
 | [Airplane Pilot](https://www.usajobs.gov:443/job/888573800) | Multiple Locations | 2026-12-31 | [Apply Here](https://www.usajobs.gov:443/job/888573800) |
@@ -581,6 +589,7 @@ Welcome to the USAJobs listings page! Here you will find the most recent federal
 | [AIRPLANE PILOT](https://www.usajobs.gov:443/job/894620000) | Keesler AFB, Mississippi | 2026-12-07 | [Apply Here](https://www.usajobs.gov:443/job/894620000) |
 | [AIRPLANE PILOT](https://www.usajobs.gov:443/job/894683100) | Peterson AFB, Colorado | 2026-12-14 | [Apply Here](https://www.usajobs.gov:443/job/894683100) |
 | [AIRPLANE PILOT](https://www.usajobs.gov:443/job/894739200) | Middletown, Pennsylvania | 2026-12-16 | [Apply Here](https://www.usajobs.gov:443/job/894739200) |
+| [Recreation Aid](https://www.usajobs.gov:443/job/894967000) | Nellis AFB, Nevada | 2026-12-11 | [Apply Here](https://www.usajobs.gov:443/job/894967000) |
 | [Assistant General Counsel](https://www.usajobs.gov:443/job/892178800) | Washington, District of Columbia | 2026-12-07 | [Apply Here](https://www.usajobs.gov:443/job/892178800) |
 | [Data Solutions Developer](https://www.usajobs.gov:443/job/859907200) | Woodlawn, Maryland | 2026-12-31 | [Apply Here](https://www.usajobs.gov:443/job/859907200) |
 | [Paralegal Specialist](https://www.usajobs.gov:443/job/893679200) | Washington, District of Columbia | 2026-12-07 | [Apply Here](https://www.usajobs.gov:443/job/893679200) |
@@ -611,6 +620,7 @@ Welcome to the USAJobs listings page! Here you will find the most recent federal
 | [Physician - Deputy Chief Primary Care](https://www.usajobs.gov:443/job/891968000) | Longview, Texas | 2026-12-31 | [Apply Here](https://www.usajobs.gov:443/job/891968000) |
 | [DATA ANALYTICS SPECIALIST](https://www.usajobs.gov:443/job/895196000) | Topeka, Kansas | 2026-12-17 | [Apply Here](https://www.usajobs.gov:443/job/895196000) |
 | [STATE DATA AND ANALYTICS OFFICER (Title 5)](https://www.usajobs.gov:443/job/894064800) | Hartford, Connecticut | 2026-12-08 | [Apply Here](https://www.usajobs.gov:443/job/894064800) |
+| [Program Analyst (Data Analytics), GS-0343-14 MP](https://www.usajobs.gov:443/job/895066200) | Alexandria, Virginia | 2026-12-14 | [Apply Here](https://www.usajobs.gov:443/job/895066200) |
 | [Senior Program Analyst (Data Integration & Analytics)](https://www.usajobs.gov:443/job/894598900) | Washington, District of Columbia | 2026-12-07 | [Apply Here](https://www.usajobs.gov:443/job/894598900) |
 | [TITLE 5 STATE DATA AND ANALYTICS OFFICER (MI Chief of Joint Staff)](https://www.usajobs.gov:443/job/893915500) | Lansing, Michigan | 2026-12-13 | [Apply Here](https://www.usajobs.gov:443/job/893915500) |
 | [TITLE 5 STATE DATA AND ANALYTICS OFFICER (MI Chief of Joint Staff)](https://www.usajobs.gov:443/job/893916300) | Lansing, Michigan | 2026-12-13 | [Apply Here](https://www.usajobs.gov:443/job/893916300) |
@@ -626,12 +636,13 @@ Welcome to the USAJobs listings page! Here you will find the most recent federal
 | [Supervisory Health Insurance Specialist](https://www.usajobs.gov:443/job/893931300) | Location Negotiable After Selection | 2026-12-07 | [Apply Here](https://www.usajobs.gov:443/job/893931300) |
 | [Emergency Management Specialist (Response)](https://www.usajobs.gov:443/job/895097000) | Chicago, Illinois | 2026-12-11 | [Apply Here](https://www.usajobs.gov:443/job/895097000) |
 | [Program Manager](https://www.usajobs.gov:443/job/895210800) | Washington, District of Columbia | 2026-12-18 | [Apply Here](https://www.usajobs.gov:443/job/895210800) |
-| [IG Auditor/Program Analyst](https://www.usajobs.gov:443/job/757394900) | Washington, District of Columbia | 2027-01-31 | [Apply Here](https://www.usajobs.gov:443/job/757394900) |
 | [Supervisory Management and Program Analyst](https://www.usajobs.gov:443/job/894571500) | Washington, District of Columbia | 2026-12-10 | [Apply Here](https://www.usajobs.gov:443/job/894571500) |
 | [Supervisory Physical Scientist](https://www.usajobs.gov:443/job/893160600) | Multiple Locations | 2026-12-07 | [Apply Here](https://www.usajobs.gov:443/job/893160600) |
 | [Supervisory General Engineer](https://www.usajobs.gov:443/job/893160900) | Multiple Locations | 2026-12-07 | [Apply Here](https://www.usajobs.gov:443/job/893160900) |
 | [Physical Scientist](https://www.usajobs.gov:443/job/893161700) | Multiple Locations | 2026-12-07 | [Apply Here](https://www.usajobs.gov:443/job/893161700) |
 | [General Engineer](https://www.usajobs.gov:443/job/893162200) | Multiple Locations | 2026-12-07 | [Apply Here](https://www.usajobs.gov:443/job/893162200) |
+| [Law Enforcement Information Systems Specialist](https://www.usajobs.gov:443/job/895129500) | San Ysidro, California | 2026-12-11 | [Apply Here](https://www.usajobs.gov:443/job/895129500) |
+| [Cryptologic Intelligence Analyst](https://www.usajobs.gov:443/job/894117600) | Multiple Locations | 2026-12-08 | [Apply Here](https://www.usajobs.gov:443/job/894117600) |
 | [Cryptologic Intelligence Analyst](https://www.usajobs.gov:443/job/894120600) | Multiple Locations | 2026-12-08 | [Apply Here](https://www.usajobs.gov:443/job/894120600) |
 | [Attorney Advisor (International) (Public Notice Flyer)](https://www.usajobs.gov:443/job/866845800) | Washington, District of Columbia | 2026-12-24 | [Apply Here](https://www.usajobs.gov:443/job/866845800) |
 | [Physical Scientist](https://www.usajobs.gov:443/job/893159300) | Multiple Locations | 2026-12-07 | [Apply Here](https://www.usajobs.gov:443/job/893159300) |
@@ -648,13 +659,14 @@ Welcome to the USAJobs listings page! Here you will find the most recent federal
 | [Engineering Technician-Direct Hire Authority](https://www.usajobs.gov:443/job/894353200) | Multiple Locations | 2026-12-11 | [Apply Here](https://www.usajobs.gov:443/job/894353200) |
 | [Interdisciplinary Geophysicist/Geologist](https://www.usajobs.gov:443/job/894377600) | Jefferson, Louisiana | 2026-12-09 | [Apply Here](https://www.usajobs.gov:443/job/894377600) |
 | [Interdisciplinary](https://www.usajobs.gov:443/job/893275400) | Concord, Massachusetts | 2026-12-09 | [Apply Here](https://www.usajobs.gov:443/job/893275400) |
-| [Interdisciplinary (Project Manager)](https://www.usajobs.gov:443/job/894705700) | San Juan, Puerto Rico | 2026-12-13 | [Apply Here](https://www.usajobs.gov:443/job/894705700) |
+| [Health Analyst](https://www.usajobs.gov:443/job/892500600) | Washington, District of Columbia | 2026-12-18 | [Apply Here](https://www.usajobs.gov:443/job/892500600) |
 | [Program Analyst](https://www.usajobs.gov:443/job/894636000) | Charleston, South Carolina | 2026-12-10 | [Apply Here](https://www.usajobs.gov:443/job/894636000) |
 | [Senior Planning Analyst](https://www.usajobs.gov:443/job/895020100) | Portland, Oregon | 2026-12-12 | [Apply Here](https://www.usajobs.gov:443/job/895020100) |
 | [STATISTICIAN (Recruitment Incentives Available)](https://www.usajobs.gov:443/job/893680500) | Multiple Locations | 2026-12-11 | [Apply Here](https://www.usajobs.gov:443/job/893680500) |
 | [PROGRAM ANALYST](https://www.usajobs.gov:443/job/894659600) | Mechanicsburg, Pennsylvania | 2026-12-09 | [Apply Here](https://www.usajobs.gov:443/job/894659600) |
 | [MANAGEMENT AND PROGRAM ANALYST](https://www.usajobs.gov:443/job/894061500) | Pearl Harbor, Hawaii | 2026-12-07 | [Apply Here](https://www.usajobs.gov:443/job/894061500) |
 | [Quality Assurance Specialist](https://www.usajobs.gov:443/job/894034400) | Santa Barbara, California | 2026-12-11 | [Apply Here](https://www.usajobs.gov:443/job/894034400) |
+| [International Economist](https://www.usajobs.gov:443/job/895262100) | District of Columbia, District of Columbia | 2026-12-21 | [Apply Here](https://www.usajobs.gov:443/job/895262100) |
 | [PROGRAM ANALYST](https://www.usajobs.gov:443/job/890462800) | Colchester, Vermont | 2026-12-27 | [Apply Here](https://www.usajobs.gov:443/job/890462800) |
 | [IT SPEC (SYSANALYSIS)](https://www.usajobs.gov:443/job/882883200) | McChord AFB, Washington | 2026-12-18 | [Apply Here](https://www.usajobs.gov:443/job/882883200) |
 | [IR ASSESSMENT AND ACCRED ASSOCIATE II](https://www.usajobs.gov:443/job/894263100) | Fort McNair, District of Columbia | 2026-12-31 | [Apply Here](https://www.usajobs.gov:443/job/894263100) |
@@ -662,10 +674,9 @@ Welcome to the USAJobs listings page! Here you will find the most recent federal
 | [Social Science Research Analyst](https://www.usajobs.gov:443/job/893075000) | Multiple Locations | 2027-02-17 | [Apply Here](https://www.usajobs.gov:443/job/893075000) |
 | [Without Compensation (WOC) Research Statistical Assistant](https://www.usajobs.gov:443/job/894848100) | Long Beach, California | 2026-12-15 | [Apply Here](https://www.usajobs.gov:443/job/894848100) |
 | [RECORDS & INFO MANAGEMENT SPECIALIST (KNOWLEDGE MANAGEMENT)](https://www.usajobs.gov:443/job/893942900) | McChord AFB, Washington | 2027-01-07 | [Apply Here](https://www.usajobs.gov:443/job/893942900) |
+| [Director of Budget and Data Analysis](https://www.usajobs.gov:443/job/895417600) | Washington, District of Columbia | 2026-12-21 | [Apply Here](https://www.usajobs.gov:443/job/895417600) |
 | [PROGRAM ANALYST (TITLE 32)](https://www.usajobs.gov:443/job/891043400) | Springfield, Illinois | 2027-10-29 | [Apply Here](https://www.usajobs.gov:443/job/891043400) |
 | [QUALITY ASSURANCE SPECIALIST](https://www.usajobs.gov:443/job/894038600) | Fairchild AFB, Washington | 2026-12-23 | [Apply Here](https://www.usajobs.gov:443/job/894038600) |
-| [PROGRAM ANALYST](https://www.usajobs.gov:443/job/893836400) | Camp Murray, Washington | 2026-12-20 | [Apply Here](https://www.usajobs.gov:443/job/893836400) |
-| [QUALITY ASSURANCE SPECIALIST (T32)](https://www.usajobs.gov:443/job/894176500) | Montgomery, Alabama | 2026-12-24 | [Apply Here](https://www.usajobs.gov:443/job/894176500) |
 
 ## Web Development Jobs
 
@@ -675,8 +686,8 @@ Welcome to the USAJobs listings page! Here you will find the most recent federal
 | [Applications Administrator](https://www.usajobs.gov:443/job/887481500) | Phoenix, Arizona | 2026-12-18 | [Apply Here](https://www.usajobs.gov:443/job/887481500) |
 | [Information Technology Specialist - Web Developer](https://www.usajobs.gov:443/job/894885200) | Washington, District of Columbia | 2026-12-15 | [Apply Here](https://www.usajobs.gov:443/job/894885200) |
 | [IT SPECIALIST (INTERNET)](https://www.usajobs.gov:443/job/873110200) | Annapolis, Maryland | 2027-01-05 | [Apply Here](https://www.usajobs.gov:443/job/873110200) |
-| [Node-React Full Stack Web Application Developer](https://www.usajobs.gov:443/job/855341900) | Woodlawn, Maryland | 2026-12-31 | [Apply Here](https://www.usajobs.gov:443/job/855341900) |
 | [Full Stack Developer](https://www.usajobs.gov:443/job/894933800) | Arlington, Virginia | 2026-12-17 | [Apply Here](https://www.usajobs.gov:443/job/894933800) |
+| [Node-React Full Stack Web Application Developer](https://www.usajobs.gov:443/job/855341900) | Woodlawn, Maryland | 2026-12-31 | [Apply Here](https://www.usajobs.gov:443/job/855341900) |
 | [Full Stack Developer](https://www.usajobs.gov:443/job/894932100) | Arlington, Virginia | 2026-12-17 | [Apply Here](https://www.usajobs.gov:443/job/894932100) |
 | [Information Technology Specialist (Applications Software)](https://www.usajobs.gov:443/job/892681700) | San Antonio, Texas | 2026-12-22 | [Apply Here](https://www.usajobs.gov:443/job/892681700) |
 | [Information Technology Specialist (Systems Analysis/ Internet)](https://www.usajobs.gov:443/job/895055000) | Schofield Barracks, Hawaii | 2026-12-18 | [Apply Here](https://www.usajobs.gov:443/job/895055000) |
@@ -697,6 +708,7 @@ Welcome to the USAJobs listings page! Here you will find the most recent federal
 | [Supervisory Agricultural Economist](https://www.usajobs.gov:443/job/894398400) | Kansas City, Missouri | 2026-12-18 | [Apply Here](https://www.usajobs.gov:443/job/894398400) |
 | [SUPERVISORY PROGRAM MANAGER](https://www.usajobs.gov:443/job/893950800) | Lakehurst, New Jersey | 2026-12-10 | [Apply Here](https://www.usajobs.gov:443/job/893950800) |
 | [Node-React Full Stack Web Application Developer - DHA](https://www.usajobs.gov:443/job/865142100) | Woodlawn, Maryland | 2026-12-31 | [Apply Here](https://www.usajobs.gov:443/job/865142100) |
+| [IT SPECIALIST(APPSW)](https://www.usajobs.gov:443/job/895186800) | Multiple Locations | 2026-12-21 | [Apply Here](https://www.usajobs.gov:443/job/895186800) |
 | [IT Specialist (Applications Software)](https://www.usajobs.gov:443/job/894793100) | Multiple Locations | 2026-12-15 | [Apply Here](https://www.usajobs.gov:443/job/894793100) |
 | [IT Specialist (Applications Software)](https://www.usajobs.gov:443/job/894793200) | Multiple Locations | 2026-12-15 | [Apply Here](https://www.usajobs.gov:443/job/894793200) |
 | [Senior Adviser for Strategic Communications](https://www.usajobs.gov:443/job/895071000) | Washington, District of Columbia | 2026-12-16 | [Apply Here](https://www.usajobs.gov:443/job/895071000) |
@@ -784,6 +796,7 @@ Welcome to the USAJobs listings page! Here you will find the most recent federal
 | [INFORMATION TECHNOLOGY SPECIALIST (SYSANALYSIS)](https://www.usajobs.gov:443/job/894356600) | Stafford, Virginia | 2026-12-08 | [Apply Here](https://www.usajobs.gov:443/job/894356600) |
 | [Data Engineer](https://www.usajobs.gov:443/job/759326100) | Washington, District of Columbia | 2027-01-31 | [Apply Here](https://www.usajobs.gov:443/job/759326100) |
 | [SI Software Engineer](https://www.usajobs.gov:443/job/893002300) | Location Negotiable After Selection | 2027-01-31 | [Apply Here](https://www.usajobs.gov:443/job/893002300) |
+| [Research Geophysicist](https://www.usajobs.gov:443/job/893792000) | Multiple Locations | 2026-12-21 | [Apply Here](https://www.usajobs.gov:443/job/893792000) |
 | [Information Technology Audit Director](https://www.usajobs.gov:443/job/893843600) | Multiple Locations | 2026-12-07 | [Apply Here](https://www.usajobs.gov:443/job/893843600) |
 | [IT SPECIALIST (ENTERPRISE ARCHITECTURE)](https://www.usajobs.gov:443/job/894690000) | Fort Meade, Maryland | 2026-12-10 | [Apply Here](https://www.usajobs.gov:443/job/894690000) |
 | [IT SPECIALIST (POLICY AND PLANNING)](https://www.usajobs.gov:443/job/872648800) | Multiple Locations | 2027-04-30 | [Apply Here](https://www.usajobs.gov:443/job/872648800) |
@@ -829,8 +842,8 @@ Welcome to the USAJobs listings page! Here you will find the most recent federal
 | [Senior Security Engineer](https://www.usajobs.gov:443/job/888370900) | Multiple Locations | 2027-04-07 | [Apply Here](https://www.usajobs.gov:443/job/888370900) |
 | [IT SPECIALIST (NETWORK)](https://www.usajobs.gov:443/job/894567600) | Fort Meade, Maryland | 2026-12-08 | [Apply Here](https://www.usajobs.gov:443/job/894567600) |
 | [Deputy Chief Information Security Officer, MC-2210-3A](https://www.usajobs.gov:443/job/894203800) | Washington, District of Columbia | 2026-12-11 | [Apply Here](https://www.usajobs.gov:443/job/894203800) |
-| [VISUAL INFORMATION SPECIALIST (TECHNICAL IMAGING)](https://www.usajobs.gov:443/job/863506400) | Bremerton, Washington | 2027-04-01 | [Apply Here](https://www.usajobs.gov:443/job/863506400) |
 | [IT CYBERSECURITY SPECIALIST (SYSANALYSIS/INFOSEC)](https://www.usajobs.gov:443/job/895076900) | Pearl Harbor, Hawaii | 2026-12-11 | [Apply Here](https://www.usajobs.gov:443/job/895076900) |
+| [VISUAL INFORMATION SPECIALIST (TECHNICAL IMAGING)](https://www.usajobs.gov:443/job/863506400) | Bremerton, Washington | 2027-04-01 | [Apply Here](https://www.usajobs.gov:443/job/863506400) |
 | [IT CYBERSECURITY SPECIALIST (SYSANALYSIS/INFOSEC)](https://www.usajobs.gov:443/job/895401400) | Multiple Locations | 2026-12-14 | [Apply Here](https://www.usajobs.gov:443/job/895401400) |
 | [IT SPECIALIST (SYSADMIN/INFOSEC)](https://www.usajobs.gov:443/job/894321100) | Naval Shipyard, Portsmouth, Virginia | 2026-12-07 | [Apply Here](https://www.usajobs.gov:443/job/894321100) |
 | [IT SPECIALIST (SYSANALYSIS)](https://www.usajobs.gov:443/job/894396700) | Fort Meade, Maryland | 2026-12-07 | [Apply Here](https://www.usajobs.gov:443/job/894396700) |
@@ -883,6 +896,7 @@ Welcome to the USAJobs listings page! Here you will find the most recent federal
 | [Engineer (Palace Acquire Intern)](https://www.usajobs.gov:443/job/887072300) | Multiple Locations | 2027-09-30 | [Apply Here](https://www.usajobs.gov:443/job/887072300) |
 | [Volunteer Law Intern (Summer 2027)](https://www.usajobs.gov:443/job/893615200) | Multiple Locations | 2027-02-05 | [Apply Here](https://www.usajobs.gov:443/job/893615200) |
 | [IT SPECIALIST (INTERNET)](https://www.usajobs.gov:443/job/873110200) | Annapolis, Maryland | 2027-01-05 | [Apply Here](https://www.usajobs.gov:443/job/873110200) |
+| [International Economist](https://www.usajobs.gov:443/job/895262100) | District of Columbia, District of Columbia | 2026-12-21 | [Apply Here](https://www.usajobs.gov:443/job/895262100) |
 | [Physician (Internal Medicine)](https://www.usajobs.gov:443/job/875136100) | Randolph AFB, Texas | 2027-01-31 | [Apply Here](https://www.usajobs.gov:443/job/875136100) |
 | [Physician (Internal Medicine)](https://www.usajobs.gov:443/job/877256800) | Multiple Locations | 2027-01-31 | [Apply Here](https://www.usajobs.gov:443/job/877256800) |
 | [Physician (Internal Medicine)](https://www.usajobs.gov:443/job/879342200) | Fort Sam Houston, Texas | 2027-01-31 | [Apply Here](https://www.usajobs.gov:443/job/879342200) |
@@ -900,12 +914,9 @@ Welcome to the USAJobs listings page! Here you will find the most recent federal
 | [International Programs Manager](https://www.usajobs.gov:443/job/895283400) | Rockville, Maryland | 2026-12-18 | [Apply Here](https://www.usajobs.gov:443/job/895283400) |
 | [PHYSICIAN- INTERNAL MED Columbia MO](https://www.usajobs.gov:443/job/878042100) | Columbia, Missouri | 2026-12-28 | [Apply Here](https://www.usajobs.gov:443/job/878042100) |
 | [Summer Intern (Legal Administrative Specialist)](https://www.usajobs.gov:443/job/886742000) | Multiple Locations | 2026-12-11 | [Apply Here](https://www.usajobs.gov:443/job/886742000) |
-| [Summer High-school Intern Program (SHIP) - Boulder, CO (Volunteer; STEM Fields)](https://www.usajobs.gov:443/job/891154800) | Boulder, Colorado | 2027-02-09 | [Apply Here](https://www.usajobs.gov:443/job/891154800) |
 | [Diagnostic Radiologic Technologist (Magnetic Resonance Imaging)](https://www.usajobs.gov:443/job/890465000) | Gainesville, Florida | 2026-12-31 | [Apply Here](https://www.usajobs.gov:443/job/890465000) |
 | [Student Cooperative for the Research and Insights Solution Center (RISC) (PAID)](https://www.usajobs.gov:443/job/893983700) | Arlington, Virginia | 2026-12-08 | [Apply Here](https://www.usajobs.gov:443/job/893983700) |
 | [Licensed Practical Nurse - Nail Tech (Knoxville, TN)](https://www.usajobs.gov:443/job/895319600) | Knoxville, Tennessee | 2026-12-09 | [Apply Here](https://www.usajobs.gov:443/job/895319600) |
-| [Student Trainee (Sales Store Checker)](https://www.usajobs.gov:443/job/894429900) | Norfolk, Virginia | 2026-12-06 | [Apply Here](https://www.usajobs.gov:443/job/894429900) |
-| [Student Trainee (Sales Store Checker)](https://www.usajobs.gov:443/job/894429800) | Norfolk, Virginia | 2026-12-06 | [Apply Here](https://www.usajobs.gov:443/job/894429800) |
 | [Student Trainee (Intelligence)](https://www.usajobs.gov:443/job/891420400) | Multiple Locations | 2027-11-01 | [Apply Here](https://www.usajobs.gov:443/job/891420400) |
 | [Student Trainee (Clerk/Office Automation)](https://www.usajobs.gov:443/job/893600700) | Fort Wayne, Indiana | 2026-12-31 | [Apply Here](https://www.usajobs.gov:443/job/893600700) |
 | [Student Trainee (Clerical)](https://www.usajobs.gov:443/job/895237200) | San Diego, California | 2027-01-04 | [Apply Here](https://www.usajobs.gov:443/job/895237200) |
@@ -918,11 +929,15 @@ Welcome to the USAJobs listings page! Here you will find the most recent federal
 | [Student Trainee (Compliance and Policy)](https://www.usajobs.gov:443/job/880490300) | Washington, District of Columbia | 2026-12-31 | [Apply Here](https://www.usajobs.gov:443/job/880490300) |
 | [Student Trainee (Data Scientist) Pathways Intern](https://www.usajobs.gov:443/job/893042500) | Multiple Locations | 2026-12-15 | [Apply Here](https://www.usajobs.gov:443/job/893042500) |
 | [Waiter (Trainee) NA 02](https://www.usajobs.gov:443/job/881745100) | Fort Bliss, Texas | 2026-12-07 | [Apply Here](https://www.usajobs.gov:443/job/881745100) |
+| [Waiter (Trainee) NA-02](https://www.usajobs.gov:443/job/886259000) | Joint Base Lewis-McChord, Washington | 2026-12-23 | [Apply Here](https://www.usajobs.gov:443/job/886259000) |
+| [Waiter (Trainee) NA-02](https://www.usajobs.gov:443/job/885550800) | Multiple Locations | 2026-12-21 | [Apply Here](https://www.usajobs.gov:443/job/885550800) |
 | [Lead Biomedical Equipment Support Specialist](https://www.usajobs.gov:443/job/894134600) | Greenville, North Carolina | 2026-12-07 | [Apply Here](https://www.usajobs.gov:443/job/894134600) |
 | [Lead Biomedical Equipment Support Specialist](https://www.usajobs.gov:443/job/894140900) | Durham, North Carolina | 2026-12-07 | [Apply Here](https://www.usajobs.gov:443/job/894140900) |
+| [PIPEFITTER](https://www.usajobs.gov:443/job/895095500) | Bethesda, Maryland | 2027-12-06 | [Apply Here](https://www.usajobs.gov:443/job/895095500) |
 | [Assistant General Counsel](https://www.usajobs.gov:443/job/893618500) | Washington, District of Columbia | 2026-12-09 | [Apply Here](https://www.usajobs.gov:443/job/893618500) |
 | [SUPERVISORY TRAINING INSTRUCTOR](https://www.usajobs.gov:443/job/895177500) | Kittery, Maine | 2026-12-10 | [Apply Here](https://www.usajobs.gov:443/job/895177500) |
 | [Biomedical Equipment Support Specialist (Imaging)](https://www.usajobs.gov:443/job/894664300) | Saint James, Missouri | 2026-12-09 | [Apply Here](https://www.usajobs.gov:443/job/894664300) |
+| [Student Trainee (Laborer-Trails)](https://www.usajobs.gov:443/job/895315900) | Empire, Michigan | 2026-12-21 | [Apply Here](https://www.usajobs.gov:443/job/895315900) |
 | [CAP Program Office Admin Support Assistant](https://www.usajobs.gov:443/job/893265400) | Bremerton, Washington | 2026-12-11 | [Apply Here](https://www.usajobs.gov:443/job/893265400) |
 | [Biomedical Equipment Support Specialist](https://www.usajobs.gov:443/job/893781100) | Memphis, Tennessee | 2027-09-30 | [Apply Here](https://www.usajobs.gov:443/job/893781100) |
 | [Medical Equipment Repairer - Electrician](https://www.usajobs.gov:443/job/895147200) | Portland, Oregon | 2026-12-17 | [Apply Here](https://www.usajobs.gov:443/job/895147200) |
@@ -940,9 +955,8 @@ Welcome to the USAJobs listings page! Here you will find the most recent federal
 | [Health Technician (Hearing Instrument Specialist)](https://www.usajobs.gov:443/job/895042000) | Durham, North Carolina | 2027-01-04 | [Apply Here](https://www.usajobs.gov:443/job/895042000) |
 | [Health Technician (Hearing Instrument Technician)](https://www.usajobs.gov:443/job/888530300) | Mayaguez, Puerto Rico | 2026-12-31 | [Apply Here](https://www.usajobs.gov:443/job/888530300) |
 | [Health Technician (Hearing Instrument Technician)](https://www.usajobs.gov:443/job/888901200) | Salisbury, North Carolina | 2027-01-13 | [Apply Here](https://www.usajobs.gov:443/job/888901200) |
-| [Biomedical Equipment Specialist](https://www.usajobs.gov:443/job/893692700) | Albuquerque, New Mexico | 2026-12-11 | [Apply Here](https://www.usajobs.gov:443/job/893692700) |
-| [Health Technician (Hearing Instrument Technician)](https://www.usajobs.gov:443/job/893790400) | Huntington, West Virginia | 2026-12-31 | [Apply Here](https://www.usajobs.gov:443/job/893790400) |
 | [Summer High-school Intern Program (SHIP) -Gaithersburg, MD (Volunteer; STEM Fields)](https://www.usajobs.gov:443/job/891154500) | Gaithersburg, Maryland | 2027-02-09 | [Apply Here](https://www.usajobs.gov:443/job/891154500) |
+| [Summer High-school Intern Program (SHIP) - Boulder, CO (Volunteer; STEM Fields)](https://www.usajobs.gov:443/job/891154800) | Boulder, Colorado | 2027-02-09 | [Apply Here](https://www.usajobs.gov:443/job/891154800) |
 | [Trial Attorney (Open Continuous)](https://www.usajobs.gov:443/job/890987800) | District of Columbia, District of Columbia | 2027-03-05 | [Apply Here](https://www.usajobs.gov:443/job/890987800) |
 | [Staff Psychologist-Mental Health Residential Rehabilitation Treatment Program](https://www.usajobs.gov:443/job/887177500) | Orlando, Florida | 2026-12-31 | [Apply Here](https://www.usajobs.gov:443/job/887177500) |
 | [Staff Psychologist Primary Care Mental Health Integration (PCMHI)](https://www.usajobs.gov:443/job/894818300) | West Palm Beach, Florida | 2026-12-31 | [Apply Here](https://www.usajobs.gov:443/job/894818300) |
@@ -964,5 +978,5 @@ Welcome to the USAJobs listings page! Here you will find the most recent federal
 - Click on the job title link to view more details and apply.
 - Ensure your resume and cover letter are updated.
 
-*Last Updated: 2026-12-06 06:11:05 UTC*
+*Last Updated: 2026-12-07 06:39:53 UTC*
 
