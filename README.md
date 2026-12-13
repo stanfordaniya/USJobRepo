@@ -224,9 +224,7 @@ Welcome to the USAJobs listings page! Here you will find the most recent federal
 | [IT SPECIALIST (INFOSEC)](https://www.usajobs.gov:443/job/895253600) | Pearl Harbor, Hawaii | 2027-02-04 | [Apply Here](https://www.usajobs.gov:443/job/895253600) |
 | [IT SPECIALIST (INFOSEC)](https://www.usajobs.gov:443/job/894537200) | Patuxent River, Maryland | 2026-12-16 | [Apply Here](https://www.usajobs.gov:443/job/894537200) |
 | [Supervisory IT Specialist (Security)](https://www.usajobs.gov:443/job/894000800) | McClellan, California | 2026-12-14 | [Apply Here](https://www.usajobs.gov:443/job/894000800) |
-| [Security Specialist](https://www.usajobs.gov:443/job/894517700) | Columbia, Maryland | 2026-12-12 | [Apply Here](https://www.usajobs.gov:443/job/894517700) |
 | [Technical Writer-Editor](https://www.usajobs.gov:443/job/894842000) | Multiple Locations | 2026-12-16 | [Apply Here](https://www.usajobs.gov:443/job/894842000) |
-| [Supervisory Human Resources Specialist (Military)](https://www.usajobs.gov:443/job/894892800) | Fort Meade, Maryland | 2026-12-12 | [Apply Here](https://www.usajobs.gov:443/job/894892800) |
 | [Intelligence Specialist (S&T Analyst)](https://www.usajobs.gov:443/job/895510500) | Fort Gordon, Georgia | 2026-12-21 | [Apply Here](https://www.usajobs.gov:443/job/895510500) |
 | [IT Systems Analyst (Interface Agreements and Integration)](https://www.usajobs.gov:443/job/894502900) | Multiple Locations | 2026-12-16 | [Apply Here](https://www.usajobs.gov:443/job/894502900) |
 | [Supervisory Cyber Tactical Planner](https://www.usajobs.gov:443/job/894673400) | Fort Gordon, Georgia | 2026-12-13 | [Apply Here](https://www.usajobs.gov:443/job/894673400) |
@@ -242,6 +240,8 @@ Welcome to the USAJobs listings page! Here you will find the most recent federal
 | [Intelligence Specialist (Operations)](https://www.usajobs.gov:443/job/894542600) | Fort Meade, Maryland | 2026-12-14 | [Apply Here](https://www.usajobs.gov:443/job/894542600) |
 | [Intelligence Specialist (Operations)](https://www.usajobs.gov:443/job/895908600) | Fort Meade, Maryland | 2026-12-21 | [Apply Here](https://www.usajobs.gov:443/job/895908600) |
 | [INTELLIGENCE SPECIALIST](https://www.usajobs.gov:443/job/895508400) | Ramstein, Germany | 2026-12-14 | [Apply Here](https://www.usajobs.gov:443/job/895508400) |
+| [IT Specialist (Network)](https://www.usajobs.gov:443/job/896009200) | Fort Huachuca, Arizona | 2026-12-22 | [Apply Here](https://www.usajobs.gov:443/job/896009200) |
+| [Criminal Investigator](https://www.usajobs.gov:443/job/895095700) | Augusta, Georgia | 2026-12-14 | [Apply Here](https://www.usajobs.gov:443/job/895095700) |
 | [Penetration Testing Lead](https://www.usajobs.gov:443/job/895742700) | Arlington, Virginia | 2027-06-03 | [Apply Here](https://www.usajobs.gov:443/job/895742700) |
 | [Lead IT Cybersecurity Specialist (InfoSec)](https://www.usajobs.gov:443/job/894990600) | Multiple Locations | 2026-12-14 | [Apply Here](https://www.usajobs.gov:443/job/894990600) |
 | [Engineer/Developer - Capabilities Development Specialist](https://www.usajobs.gov:443/job/895207800) | Fort Meade, Maryland | 2026-12-14 | [Apply Here](https://www.usajobs.gov:443/job/895207800) |
@@ -767,6 +767,7 @@ Welcome to the USAJobs listings page! Here you will find the most recent federal
 | [Nursing Assistant (Open Continuous)](https://www.usajobs.gov:443/job/894602200) | Hines, Illinois | 2027-01-04 | [Apply Here](https://www.usajobs.gov:443/job/894602200) |
 | [Clinical Lab Scientist](https://www.usajobs.gov:443/job/896327100) | New Port Richey, Florida | 2026-12-21 | [Apply Here](https://www.usajobs.gov:443/job/896327100) |
 | [MACHINIST (TITLE 32)](https://www.usajobs.gov:443/job/884206300) | Smyrna, Tennessee | 2026-12-25 | [Apply Here](https://www.usajobs.gov:443/job/884206300) |
+| [MACHINIST (Title 32)](https://www.usajobs.gov:443/job/895775400) | Saginaw, Texas | 2026-12-27 | [Apply Here](https://www.usajobs.gov:443/job/895775400) |
 | [MACHINED PARTS INSPECTOR](https://www.usajobs.gov:443/job/896048200) | Kittery, Maine | 2026-12-17 | [Apply Here](https://www.usajobs.gov:443/job/896048200) |
 | [MACHINIST](https://www.usajobs.gov:443/job/888004400) | Moffett Field, California | 2026-12-15 | [Apply Here](https://www.usajobs.gov:443/job/888004400) |
 | [MACHINIST - TITLE 32](https://www.usajobs.gov:443/job/895353800) | Richmond, Kentucky | 2026-12-26 | [Apply Here](https://www.usajobs.gov:443/job/895353800) |
@@ -952,5 +953,5 @@ Welcome to the USAJobs listings page! Here you will find the most recent federal
 - Click on the job title link to view more details and apply.
 - Ensure your resume and cover letter are updated.
 
-*Last Updated: 2026-12-12 13:55:06 UTC*
+*Last Updated: 2026-12-13 11:59:41 UTC*
 
